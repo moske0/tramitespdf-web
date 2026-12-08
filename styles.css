@@ -39,7 +39,7 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 .logo-word{display:inline-flex;overflow:hidden;padding:.3em .04em .08em 0;margin:-.3em 0 -.08em}
 .logo-word>span{display:inline-block;opacity:0;transform:translateY(45%);animation:riseIn .55s cubic-bezier(.22,1,.36,1) forwards}
 .tilde-a{position:relative}
-.tilde-a::after{content:"";position:absolute;top:.32em;left:.2em;width:.24em;height:.15em;background:var(--primary);clip-path:polygon(0 100%,52% 100%,100% 0,44% 0);opacity:0;transform:translateY(-.25em) scale(.6);animation:tildeDrop .45s cubic-bezier(.34,1.56,.64,1) .32s forwards}
+.tilde-a::after{content:"";position:absolute;top:.23em;left:.18em;width:.28em;height:.17em;background:var(--primary);clip-path:polygon(0 100%,62% 100%,100% 0,38% 0);opacity:0;transform:translateY(-.25em) scale(.6);animation:tildeDrop .45s cubic-bezier(.34,1.56,.64,1) .32s forwards}
 .logo-pill{position:relative;display:inline-flex;align-items:center;justify-content:center;top:.064em;height:.87em;padding:0 .25em;border-radius:999px;background:var(--primary);color:var(--on-primary);overflow:hidden;opacity:0;transform:scaleX(1.38) scaleY(.92);transform-origin:left center;animation:compressPill .6s cubic-bezier(.22,1,.36,1) .25s forwards;transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
 .logo-pill>span{font-family:"Plus Jakarta Sans",sans-serif;font-size:.6em;font-weight:500;letter-spacing:.03em;line-height:1}
 .logo-pill::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 25%,rgba(255,255,255,.28) 50%,transparent 75%);transform:translateX(-120%);transition:transform .55s ease}
