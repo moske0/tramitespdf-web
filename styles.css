@@ -761,18 +761,18 @@ code {
 .preset-tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-bottom: 1rem;
+  gap: 0.35rem;
+  margin-bottom: 0.85rem;
 }
 
 .preset-btn {
-  min-block-size: 2.35rem;
-  padding: 0.35rem 0.75rem;
+  min-block-size: 2.2rem;
+  padding: 0.32rem 0.65rem;
   border-radius: var(--radius-pill);
   border: 1px solid var(--border);
   background: var(--surface-alt);
   color: var(--text);
-  font: 500 0.82rem/1 "Inter", sans-serif;
+  font: 500 0.8rem/1 "Inter", sans-serif;
   cursor: pointer;
 }
 
@@ -815,9 +815,15 @@ code {
 .dni-cards {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.65rem;
-  max-inline-size: 19.5rem;
+  gap: 0.6rem;
+  max-inline-size: 100%;
   margin-inline: auto;
+}
+
+@media (min-width: 34rem) {
+  .dni-cards {
+    max-inline-size: 19.5rem;
+  }
 }
 
 .dni-card-wrap {
@@ -831,6 +837,8 @@ code {
 }
 
 .dni-img {
+  position: relative;
+  z-index: 0;
   display: block;
   width: 100%;
   height: 100%;
@@ -841,6 +849,7 @@ code {
 
 .dni-bar {
   position: absolute;
+  z-index: 2;
   background: #090D16;
   border-radius: 3px;
   opacity: 0;
@@ -864,28 +873,29 @@ code {
 .bar-equipo    { left: 3.5%;  top: 30.5%; width: 5.6%;  height: 23.5%; }
 .bar-mrz       { left: 6.0%;  top: 65.5%; width: 88.0%; height: 22.0%; border-radius: 4px; }
 
-/* Malla diagonal de marca de agua anti-borrado */
+/* Malla diagonal de marca de agua anti-borrado dentro de cada cara */
 .dni-watermark-overlay {
   position: absolute;
   inset: 0;
+  z-index: 1;
   pointer-events: none;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  justify-content: space-evenly;
+  justify-content: space-around;
   align-items: center;
 }
 
 .dni-watermark-line {
-  transform: rotate(-20deg);
-  width: 135%;
+  transform: rotate(-18deg);
+  width: 145%;
   text-align: center;
   font-family: "JetBrains Mono", monospace;
-  font-size: 0.62rem;
+  font-size: 0.56rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  color: rgba(29, 78, 216, 0.8);
-  text-shadow: 0 0 3px rgba(255, 255, 255, 0.92);
+  letter-spacing: 0.05em;
+  color: rgba(29, 78, 216, 0.82);
+  text-shadow: 0 0 3px rgba(255, 255, 255, 0.95);
   white-space: nowrap;
   user-select: none;
 }
