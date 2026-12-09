@@ -788,201 +788,136 @@ code {
 }
 
 .a4-sheet {
-  background: var(--bg);
+  background: #FFFFFF;
   border: 1px solid var(--border);
   border-radius: 12px;
-  padding: 0.9rem;
+  padding: 0.75rem;
   position: relative;
   overflow: hidden;
+}
+
+.a4-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.64rem;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 0.55rem;
+}
+
+.a4-sheet[data-active-preset="sin-proteger"] .a4-exif {
+  visibility: hidden;
 }
 
 .dni-cards {
   display: grid;
-  gap: 0.75rem;
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+  max-inline-size: 19.5rem;
+  margin-inline: auto;
 }
 
-@media (min-width: 30rem) {
-  .dni-cards {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-.dni-face {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 0.75rem;
+.dni-card-wrap {
   position: relative;
+  width: 100%;
+  aspect-ratio: 473 / 301;
+  border-radius: 9px;
   overflow: hidden;
+  border: 1px solid #CBD5E1;
+  background: #FFFFFF;
+}
+
+.dni-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
   transition: filter 0.2s ease;
 }
 
-.dni-face-label {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.68rem;
-  font-weight: 600;
-  color: var(--muted);
-  margin-bottom: 0.45rem;
-  display: flex;
-  justify-content: space-between;
-}
-
-.dni-front-body {
-  display: grid;
-  grid-template-columns: 3.1rem 1fr;
-  gap: 0.6rem;
-  align-items: start;
-}
-
-.dni-avatar {
-  inline-size: 3.1rem;
-  block-size: 3.85rem;
-  border-radius: 6px;
-  background: var(--primary-container);
-  border: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--on-primary-container);
-  position: relative;
-  overflow: hidden;
-}
-
-.dni-fields {
-  display: flex;
-  flex-direction: column;
-  gap: 0.28rem;
-}
-
-.dni-field {
-  font-size: 0.72rem;
-  line-height: 1.25;
-  display: flex;
-  flex-direction: column;
-}
-
-.dni-field-k {
-  font-size: 0.6rem;
-  color: var(--muted);
-}
-
-.dni-field-v {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.68rem;
-  font-weight: 500;
-  color: var(--text);
-  position: relative;
-  display: inline-block;
-  padding: 0.08rem 0.2rem;
+.dni-bar {
+  position: absolute;
+  background: #090D16;
   border-radius: 3px;
-  overflow-wrap: break-word;
-  word-break: break-word;
+  opacity: 0;
+  transform: scale(0.98);
+  pointer-events: none;
+  transition: opacity 0.16s ease, transform 0.16s ease;
 }
 
-.dni-sign {
-  margin-top: 0.45rem;
-  padding-top: 0.35rem;
-  border-top: 1px dashed var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 0.64rem;
-  color: var(--muted);
-}
+/* Anverso (coordenadas calibradas sobre 473x301) */
+.bar-photo     { left: 3.5%;  top: 25.5%; width: 35.0%; height: 67.5%; border-radius: 4px; }
+.bar-ghost     { left: 81.0%; top: 58.5%; width: 12.5%; height: 15.0%; }
+.bar-support   { left: 39.5%; top: 69.0%; width: 17.5%; height: 6.8%; }
+.bar-cli-front { left: 75.5%; top: 15.0%; width: 11.2%; height: 9.2%; }
+.bar-signature { left: 43.5%; top: 75.8%; width: 29.0%; height: 12.5%; }
+.bar-can       { left: 76.5%; top: 80.5%; width: 17.0%; height: 7.8%; }
 
-.dni-sign-mark {
-  font-family: "Plus Jakarta Sans", sans-serif;
-  font-style: italic;
-  font-weight: 700;
-  font-size: 0.8rem;
-  color: var(--text);
-  padding: 0.08rem 0.45rem;
-  border-radius: 3px;
-}
+/* Reverso (coordenadas calibradas sobre 473x301) */
+.bar-address   { left: 28.5%; top: 9.5%;  width: 31.5%; height: 14.2%; }
+.bar-parents   { left: 28.5%; top: 52.0%; width: 23.5%; height: 6.0%; }
+.bar-cli-back  { left: 13.5%; top: 14.0%; width: 11.8%; height: 10.0%; }
+.bar-equipo    { left: 3.5%;  top: 30.5%; width: 5.6%;  height: 23.5%; }
+.bar-mrz       { left: 6.0%;  top: 65.5%; width: 88.0%; height: 22.0%; border-radius: 4px; }
 
-.dni-mrz {
-  margin-top: 0.55rem;
-  padding: 0.35rem 0.45rem;
-  border-radius: 4px;
-  background: var(--surface-alt);
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.6rem;
-  line-height: 1.35;
-  letter-spacing: 0.04em;
-  color: var(--text);
-  word-break: break-all;
-}
-
-/* Watermark mesh inside A4 specimen */
+/* Malla diagonal de marca de agua anti-borrado */
 .dni-watermark-overlay {
   position: absolute;
   inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   pointer-events: none;
-  padding: 0.5rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
 }
 
-.dni-watermark-text {
-  transform: rotate(-14deg);
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.6rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: var(--primary);
-  background: rgba(219, 234, 254, 0.72);
-  border: 1px dashed var(--primary);
-  padding: 0.24rem 0.55rem;
-  border-radius: 6px;
+.dni-watermark-line {
+  transform: rotate(-20deg);
+  width: 135%;
   text-align: center;
-  max-width: 92%;
-}
-
-:root[data-theme="dark"] .dni-watermark-text {
-  background: rgba(15, 23, 42, 0.85);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .dni-watermark-text {
-    background: rgba(15, 23, 42, 0.85);
-  }
-}
-
-/* Opaque redaction states driven by data-active-preset */
-.redact-box {
-  transition: background-color 0.15s ease, color 0.15s ease;
-}
-
-.a4-sheet[data-active-preset="alquiler"] .dni-face,
-.a4-sheet[data-active-preset="empleo"] .dni-face,
-.a4-sheet[data-active-preset="hotel"] .dni-face {
-  filter: grayscale(100%) contrast(1.04);
-}
-
-.a4-sheet[data-active-preset="alquiler"] [data-redact="support"],
-.a4-sheet[data-active-preset="alquiler"] [data-redact="signature"],
-.a4-sheet[data-active-preset="alquiler"] [data-redact="parents"],
-.a4-sheet[data-active-preset="alquiler"] [data-redact="address"],
-.a4-sheet[data-active-preset="alquiler"] [data-redact="mrz"],
-.a4-sheet[data-active-preset="empleo"] [data-redact="support"],
-.a4-sheet[data-active-preset="empleo"] [data-redact="signature"],
-.a4-sheet[data-active-preset="empleo"] [data-redact="parents"],
-.a4-sheet[data-active-preset="empleo"] [data-redact="mrz"],
-.a4-sheet[data-active-preset="hotel"] [data-redact="support"],
-.a4-sheet[data-active-preset="hotel"] [data-redact="signature"],
-.a4-sheet[data-active-preset="hotel"] [data-redact="parents"],
-.a4-sheet[data-active-preset="hotel"] [data-redact="address"],
-.a4-sheet[data-active-preset="hotel"] [data-redact="mrz"] {
-  background: #020617;
-  color: transparent;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: rgba(29, 78, 216, 0.8);
+  text-shadow: 0 0 3px rgba(255, 255, 255, 0.92);
+  white-space: nowrap;
   user-select: none;
 }
 
+/* Estados activos por preset */
+.a4-sheet[data-active-preset="alquiler"] .dni-img,
+.a4-sheet[data-active-preset="empleo"] .dni-img,
+.a4-sheet[data-active-preset="hotel"] .dni-img {
+  filter: grayscale(100%) contrast(1.06);
+}
+
 .a4-sheet[data-active-preset="alquiler"] [data-redact="photo"],
-.a4-sheet[data-active-preset="hotel"] [data-redact="photo"] {
-  background: #020617;
-  color: #020617;
+.a4-sheet[data-active-preset="alquiler"] [data-redact="support"],
+.a4-sheet[data-active-preset="alquiler"] [data-redact="signature"],
+.a4-sheet[data-active-preset="alquiler"] [data-redact="can"],
+.a4-sheet[data-active-preset="alquiler"] [data-redact="address"],
+.a4-sheet[data-active-preset="alquiler"] [data-redact="parents"],
+.a4-sheet[data-active-preset="alquiler"] [data-redact="mrz"],
+.a4-sheet[data-active-preset="hotel"] [data-redact="photo"],
+.a4-sheet[data-active-preset="hotel"] [data-redact="support"],
+.a4-sheet[data-active-preset="hotel"] [data-redact="signature"],
+.a4-sheet[data-active-preset="hotel"] [data-redact="can"],
+.a4-sheet[data-active-preset="hotel"] [data-redact="address"],
+.a4-sheet[data-active-preset="hotel"] [data-redact="parents"],
+.a4-sheet[data-active-preset="hotel"] [data-redact="mrz"],
+.a4-sheet[data-active-preset="empleo"] [data-redact="support"],
+.a4-sheet[data-active-preset="empleo"] [data-redact="signature"],
+.a4-sheet[data-active-preset="empleo"] [data-redact="can"],
+.a4-sheet[data-active-preset="empleo"] [data-redact="parents"],
+.a4-sheet[data-active-preset="empleo"] [data-redact="mrz"] {
+  opacity: 1;
+  transform: scale(1);
 }
 
 .a4-sheet[data-active-preset="banco"] .dni-watermark-overlay,

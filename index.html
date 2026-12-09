@@ -227,71 +227,70 @@
         </div>
 
         <div id="dni-a4-sheet" class="a4-sheet" data-active-preset="alquiler">
+          <div class="a4-header" aria-hidden="true">
+            <span>HOJA A4 · 2 CARAS</span>
+            <span class="a4-exif">EXIF Y GPS ELIMINADOS</span>
+          </div>
+
           <div class="dni-cards">
-            <div class="dni-face">
-              <div class="dni-face-label"><span>ANVERSO EJEMPLO</span><span>A4</span></div>
-              <div class="dni-front-body">
-                <div class="dni-avatar redact-box" data-redact="photo" aria-hidden="true">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
-                </div>
-                <div class="dni-fields">
-                  <div class="dni-field">
-                    <span class="dni-field-k">Apellidos y nombre</span>
-                    <span class="dni-field-v">ESPAÑOLA ESPAÑOLA, CARMEN</span>
-                  </div>
-                  <div class="dni-field">
-                    <span class="dni-field-k">N.º Documento / Validez</span>
-                    <span class="dni-field-v">00000000T · 01 01 2032</span>
-                  </div>
-                  <div class="dni-field">
-                    <span class="dni-field-k">N.º Soporte (sensible)</span>
-                    <span class="dni-field-v redact-box" data-redact="support">AAA000000</span>
-                  </div>
-                </div>
-              </div>
-              <div class="dni-sign">
-                <span>Firma titular</span>
-                <span class="dni-sign-mark redact-box" data-redact="signature">Carmen E.</span>
-              </div>
+            <div class="dni-card-wrap">
+              <img
+                class="dni-img"
+                src="/img/dni-anverso-especimen.webp"
+                alt="Anverso de ejemplo ficticio del DNI (Carmen Española Española, espécimen)"
+                width="473"
+                height="301"
+                fetchpriority="high"
+                decoding="async"
+              >
+              <span class="dni-bar bar-photo" data-redact="photo" aria-hidden="true"></span>
+              <span class="dni-bar bar-ghost" data-redact="photo" aria-hidden="true"></span>
+              <span class="dni-bar bar-support" data-redact="support" aria-hidden="true"></span>
+              <span class="dni-bar bar-cli-front" data-redact="support" aria-hidden="true"></span>
+              <span class="dni-bar bar-signature" data-redact="signature" aria-hidden="true"></span>
+              <span class="dni-bar bar-can" data-redact="can" aria-hidden="true"></span>
             </div>
 
-            <div class="dni-face">
-              <div class="dni-face-label"><span>REVERSO EJEMPLO</span><span>SIN EXIF</span></div>
-              <div class="dni-fields">
-                <div class="dni-field">
-                  <span class="dni-field-k">Domicilio (sensible)</span>
-                  <span class="dni-field-v redact-box" data-redact="address">C/ EJEMPLO FICTICIO 14, MADRID</span>
-                </div>
-                <div class="dni-field">
-                  <span class="dni-field-k">Hijo/a de (sensible)</span>
-                  <span class="dni-field-v redact-box" data-redact="parents">MANUEL / LUCÍA</span>
-                </div>
-              </div>
-              <div class="dni-mrz redact-box" data-redact="mrz">
-                IDESPAAA0000000&lt;00000000T&lt;&lt;&lt;&lt;&lt;<br>
-                9001012F3201019ESP&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;4<br>
-                ESPANOLA&lt;ESPANOLA&lt;&lt;CARMEN&lt;&lt;&lt;&lt;&lt;
-              </div>
+            <div class="dni-card-wrap">
+              <img
+                class="dni-img"
+                src="/img/dni-reverso-especimen.webp"
+                alt="Reverso de ejemplo ficticio del DNI con domicilio, filiación y banda MRZ"
+                width="473"
+                height="301"
+                decoding="async"
+              >
+              <span class="dni-bar bar-address" data-redact="address" aria-hidden="true"></span>
+              <span class="dni-bar bar-parents" data-redact="parents" aria-hidden="true"></span>
+              <span class="dni-bar bar-cli-back" data-redact="support" aria-hidden="true"></span>
+              <span class="dni-bar bar-equipo" data-redact="support" aria-hidden="true"></span>
+              <span class="dni-bar bar-mrz" data-redact="mrz" aria-hidden="true"></span>
             </div>
           </div>
 
           <div class="dni-watermark-overlay" aria-hidden="true">
-            <span id="dni-watermark-text" class="dni-watermark-text">SOLO PARA ALQUILER · INMOBILIARIA · 09/12/2026 · NO VÁLIDO PARA OTROS USOS</span>
+            <span class="dni-watermark-line js-dni-wm">SOLO PARA ALQUILER · INMOBILIARIA · 09/12/2026 · NO VÁLIDO PARA OTROS USOS</span>
+            <span class="dni-watermark-line js-dni-wm">SOLO PARA ALQUILER · INMOBILIARIA · 09/12/2026 · NO VÁLIDO PARA OTROS USOS</span>
+            <span class="dni-watermark-line js-dni-wm">SOLO PARA ALQUILER · INMOBILIARIA · 09/12/2026 · NO VÁLIDO PARA OTROS USOS</span>
           </div>
         </div>
 
         <div class="specimen-status" aria-live="polite">
           <div id="dni-mrz-note" class="status-line">
             <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
-            <span><strong>Asistente MRZ activo:</strong> como ocultaste el n.º de soporte en el anverso, la banda MRZ del reverso también queda tapada con barra opaca.</span>
+            <span><strong>Asistente MRZ activo:</strong> al ocultar el n.º de soporte (<code>CAA000000</code>), también se tapan con barra opaca la banda MRZ y los hologramas donde se repite.</span>
           </div>
           <div id="dni-aepd-note" class="status-line is-warning" hidden>
             <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg>
             <span><strong>Aviso AEPD:</strong> un hotel no puede quedarse copia o escaneo de tu DNI; solo puede comprobarlo visualmente y tomar los datos del registro.</span>
           </div>
+          <div id="dni-banco-note" class="status-line" hidden>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            <span><strong>Preset Banco / Financiera:</strong> copia íntegra de ambas caras en un A4 sin metadatos EXIF/GPS, exigida por la normativa de prevención del blanqueo de capitales.</span>
+          </div>
           <div id="dni-exposed-note" class="status-line is-danger" hidden>
             <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></svg>
-            <span><strong>Riesgo alto:</strong> foto original con firma, n.º de soporte, domicilio, banda MRZ legible y metadatos EXIF/GPS expuestos.</span>
+            <span><strong>Riesgo alto:</strong> copia a color con firma, n.º de soporte <code>CAA000000</code>, CAN, domicilio, filiación, banda MRZ legible y metadatos EXIF/GPS expuestos.</span>
           </div>
         </div>
       </div>

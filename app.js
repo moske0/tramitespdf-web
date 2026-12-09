@@ -101,9 +101,10 @@
   var dniSheet = document.getElementById("dni-a4-sheet");
   var dniBtns = document.querySelectorAll("[data-dni-preset]");
   if (dniSheet && dniBtns.length) {
-    var watermarkEl = document.getElementById("dni-watermark-text");
+    var watermarkEls = document.querySelectorAll(".js-dni-wm");
     var mrzNote = document.getElementById("dni-mrz-note");
     var aepdNote = document.getElementById("dni-aepd-note");
+    var bancoNote = document.getElementById("dni-banco-note");
     var exposedNote = document.getElementById("dni-exposed-note");
 
     var presetCopy = {
@@ -111,30 +112,35 @@
         wm: "SOLO PARA ALQUILER · INMOBILIARIA · 09/12/2026 · NO VÁLIDO PARA OTROS USOS",
         mrz: true,
         aepd: false,
+        banco: false,
         exposed: false
       },
       empleo: {
         wm: "SOLO PARA PROCESO DE SELECCIÓN · 09/12/2026 · NO VÁLIDO PARA OTROS USOS",
         mrz: true,
         aepd: false,
+        banco: false,
         exposed: false
       },
       hotel: {
         wm: "SOLO REGISTRO VIAJERO · 09/12/2026 · NO CONSERVAR COPIA",
         mrz: true,
         aepd: true,
+        banco: false,
         exposed: false
       },
       banco: {
         wm: "",
         mrz: false,
         aepd: false,
+        banco: true,
         exposed: false
       },
       "sin-proteger": {
         wm: "",
         mrz: false,
         aepd: false,
+        banco: false,
         exposed: true
       }
     };
@@ -149,9 +155,14 @@
           b.setAttribute("aria-pressed", String(b === btn));
         });
         dniSheet.setAttribute("data-active-preset", preset);
-        if (watermarkEl && cfg.wm) watermarkEl.textContent = cfg.wm;
+        if (watermarkEls.length && cfg.wm) {
+          watermarkEls.forEach(function (el) {
+            el.textContent = cfg.wm;
+          });
+        }
         if (mrzNote) mrzNote.hidden = !cfg.mrz;
         if (aepdNote) aepdNote.hidden = !cfg.aepd;
+        if (bancoNote) bancoNote.hidden = !cfg.banco;
         if (exposedNote) exposedNote.hidden = !cfg.exposed;
       });
     });
