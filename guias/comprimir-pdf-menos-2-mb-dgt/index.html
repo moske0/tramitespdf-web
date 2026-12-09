@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo bajar un PDF a menos de 2 MB para la DGT | TrámitesPDF</title>
+<meta name="description" content="Guía práctica para comprimir un PDF por debajo de 2 MB para trámites en la DGT sin que pierda legibilidad ni subir documentos sensibles a servidores externos.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1D4ED8">
+<link rel="canonical" href="https://tramitespdf.app/guias/comprimir-pdf-menos-2-mb-dgt/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/plus_jakarta_sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="TrámitesPDF">
+<meta property="og:title" content="Cómo bajar un PDF a menos de 2 MB para la DGT | TrámitesPDF">
+<meta property="og:description" content="Reduce cualquier PDF por debajo de 2 MB para la sede electrónica de la DGT en 150 ppp y formato plano, 100 % offline desde el móvil.">
+<meta property="og:url" content="https://tramitespdf.app/guias/comprimir-pdf-menos-2-mb-dgt/">
+<meta property="og:image" content="https://tramitespdf.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tramitespdf.app/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://tramitespdf.app/" },
+        { "@type": "ListItem", "position": 2, "name": "Guías", "item": "https://tramitespdf.app/guias/" },
+        { "@type": "ListItem", "position": 3, "name": "Comprimir PDF a menos de 2 MB para la DGT", "item": "https://tramitespdf.app/guias/comprimir-pdf-menos-2-mb-dgt/" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Cómo bajar un PDF a menos de 2 MB para la DGT",
+      "description": "Cómo reducir un archivo PDF por debajo de 2 MB para la DGT manteniendo la legibilidad y evitando carteras PDF.",
+      "inLanguage": "es-ES",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "author": { "@type": "Organization", "name": "MRodas Digital" },
+      "publisher": { "@type": "Organization", "name": "MRodas Digital", "logo": { "@type": "ImageObject", "url": "https://tramitespdf.app/apple-touch-icon.png" } },
+      "image": "https://tramitespdf.app/og-image.png"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo-tramites" href="/">
+      <span class="logo-word"><span>tr<span class="tilde-a">a</span>mites</span></span><span class="sr-only"> </span><span class="logo-pill"><span>PDF</span></span><span class="sr-only"> — Ir al inicio</span>
+    </a>
+
+    <nav id="site-nav" class="site-nav" aria-label="Principal" data-open="false">
+      <ul class="nav-list">
+        <li><a href="/#herramientas">Herramientas</a></li>
+        <li><a href="/herramientas/">Versión Web <span class="tag">Próximamente</span></a></li>
+        <li><a href="/guias/" aria-current="page">Guías</a></li>
+        <li><a href="/privacidad/">Privacidad</a></li>
+        <li><a href="/#preguntas">Preguntas</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambiar tema de color">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <span class="theme-label">Oscuro</span>
+      </button>
+      <a class="btn-play btn-sm header-cta" href="https://play.google.com/store/apps/details?id=es.tramitespdf.app" rel="noopener">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 2.7a1 1 0 0 0-1.5.86v16.88a1 1 0 0 0 1.5.86l15-8.44a1 1 0 0 0 0-1.72l-15-8.44Z"/></svg>
+        <span>Google Play</span>
+      </a>
+      <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú de navegación">
+        <svg class="icon menu-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon menu-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6l-12 12"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido" class="doc">
+  <div class="wrap prose">
+    <nav class="breadcrumbs" aria-label="Migas de pan">
+      <ol>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/guias/">Guías</a></li>
+        <li aria-current="page">Comprimir PDF a menos de 2 MB para la DGT</li>
+      </ol>
+    </nav>
+
+    <h1>Cómo bajar un PDF a menos de 2 MB para la DGT</h1>
+    <p class="updated">Actualizado el 9 de diciembre de 2026 · Lectura: 4 min</p>
+
+    <div class="summary-box">
+      <p><strong>Resumen rápido:</strong> la sede electrónica de la DGT suele fijar un límite orientativo de <strong>2 MB por archivo</strong> y requiere documentos planos estándar. Para bajar un PDF de 8 MB a menos de 2 MB sin que quede borroso, ajusta la resolución de las imágenes incrustadas a unos <strong>150 ppp</strong>, pasa a escala de grises si es texto o un contrato, y evita las carteras PDF. Verifica siempre el límite vigente en el trámite concreto de la DGT.</p>
+    </div>
+
+    <h2>Por qué pesan tanto los PDF que haces con el móvil</h2>
+    <p>Cuando escaneas o fotografías un permiso de circulación, una factura de compraventa, un contrato o un informe médico con la cámara actual de un teléfono, cada imagen ocupa entre 3 MB y 7 MB. Si juntas tres fotos en un PDF sin recomprimir las imágenes internas, el resultado supera fácilmente los 10 MB y el formulario de la sede devuelve error al adjuntarlo.</p>
+
+    <h2>Qué errores provocan que la sede rechace tu archivo</h2>
+    <ul>
+      <li><strong>Superar el tope de tamaño:</strong> aunque el PDF pese 2,05 MB, la validación del servidor bloquea la subida.</li>
+      <li><strong>Subir una cartera PDF (PDF Portfolio):</strong> algunos programas empaquetan varios documentos dentro de un contenedor especial en lugar de unir las páginas en un PDF plano. Muchos registros electrónicos españoles lo rechazan de inmediato.</li>
+      <li><strong>Bajar demasiado la calidad:</strong> comprimir a 72 ppp vuelve ilegibles sellos, matrículas, números de bastidor o códigos CSV de verificación. Mantener una base de unos 150 ppp preserva la lectura de texto pequeño y códigos.</li>
+    </ul>
+
+    <h2>Por qué evitar compresores online con documentación de tráfico</h2>
+    <p>En un trámite de transferencia de vehículo, baja, recurso de multa o duplicado de carné suelen figurar tu DNI, domicilio completo, matrícula, bastidor y datos bancarios o de compraventa. Subir ese paquete a un compresor web gratuito significa enviarlo a servidores de terceros fuera de tu control.</p>
+
+    <h2>Cómo reducir el PDF por debajo de 2 MB sin salir de tu móvil</h2>
+    <ol>
+      <li>Abre <strong>TrámitesPDF</strong> en tu teléfono Android (funciona incluso en Modo Avión).</li>
+      <li>Selecciona <strong>Comprimir PDF</strong> y elige el archivo desde el selector nativo del sistema.</li>
+      <li>Marca el objetivo orientativo <strong>DGT (2 MB)</strong> para que la app calcule el ajuste óptimo sin bajar de una resolución legible.</li>
+      <li>Comprueba en pantalla el tamaño antes y después (por ejemplo, <code>8,42 MB → 1,74 MB</code>) y guarda el PDF plano resultante en tu carpeta.</li>
+    </ol>
+    <p>La app garantiza no devolverte nunca un archivo más pesado que el original y conserva el formato estándar para que puedas adjuntarlo al momento.</p>
+
+    <p class="note">Nota orientativa: los límites técnicos de cada sede electrónica pueden cambiar según el procedimiento concreto. Comprueba siempre las instrucciones vigentes en la sede electrónica de la DGT antes de presentar el trámite.</p>
+
+    <div class="guide-cta">
+      <h2>Comprime tus PDF a 2 MB sin subirlos a internet</h2>
+      <p>Ajusta documentos al límite de la DGT, Madrid, CCAA o REG directamente en tu móvil Android, sin cuenta y sin suscripción.</p>
+      <a class="btn-play" href="https://play.google.com/store/apps/details?id=es.tramitespdf.app" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 2.7a1 1 0 0 0-1.5.86v16.88a1 1 0 0 0 1.5.86l15-8.44a1 1 0 0 0 0-1.72l-15-8.44Z"/></svg>
+        <span>Descargar TrámitesPDF en Google Play</span>
+      </a>
+    </div>
+
+    <div class="related-guides">
+      <h3>Guías relacionadas</h3>
+      <ul>
+        <li><a href="/guias/limites-tamano-pdf-sedes-electronicas/">Límite de tamaño de cada sede electrónica en España</a></li>
+        <li><a href="/guias/que-tapar-dni-alquiler-piso/">Qué tapar del DNI para alquilar un piso</a></li>
+        <li><a href="/guias/firmar-pdf-certificado-fnmt-movil/">Cómo firmar un PDF con el certificado de la FNMT en el móvil</a></li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-heading">TrámitesPDF</p>
+        <p>App Android 100 % offline para proteger tu DNI, comprimir PDF al límite de cada sede, ocultar datos y firmar con certificado FNMT o DNIe sin subir nada a la nube.</p>
+        <p class="mb-0"><a class="btn-play btn-sm" href="https://play.google.com/store/apps/details?id=es.tramitespdf.app" rel="noopener">Descargar en Google Play</a></p>
+      </div>
+      <div>
+        <p class="footer-heading">Secciones</p>
+        <ul class="footer-links">
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/herramientas/">Herramientas Web (Próximamente)</a></li>
+          <li><a href="/guias/">Guías de trámites</a></li>
+          <li><a href="/#preguntas">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Legal y contacto</p>
+        <ul class="footer-links">
+          <li><a href="/privacidad/">Política de privacidad</a></li>
+          <li><a href="/aviso-legal/">Aviso legal</a></li>
+          <li><a href="mailto:contacto@tramitespdf.app">contacto@tramitespdf.app</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>TrámitesPDF es una herramienta privada e independiente. No está afiliada, patrocinada ni avalada por la Policía Nacional, la FNMT, la AEPD, la DGT ni ningún organismo de la Administración Pública española.</p>
+      <p>&copy; 2026 MRodas Digital · Dominio oficial: <code>tramitespdf.app</code></p>
+    </div>
+  </div>
+</footer>
+
+<script src="/app.js" defer></script>
+</body>
+</html>

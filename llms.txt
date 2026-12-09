@@ -1,0 +1,40 @@
+# TrámitesPDF (tramitespdf.app)
+
+> App Android 100 % offline para preparar documentos de trámites en España (DNI protegido, compresión de PDF para sedes electrónicas, ocultación de datos para IA, escaneo, unión, división y firma electrónica avanzada con certificado FNMT o DNIe por NFC) sin subir archivos a servidores.
+
+- **Editor:** MRodas Digital
+- **Contacto:** contacto@tramitespdf.app
+- **Paquete Android:** `es.tramitespdf.app`
+- **Google Play:** https://play.google.com/store/apps/details?id=es.tramitespdf.app
+- **Requisitos:** Android 8.0 o superior
+- **Precio:** Gratis con anuncios discretos (0 € suscripción, sin pruebas trampa), pase gratuito de 24 h viendo un vídeo voluntario, o pago único opcional de 4,99 € para quitar anuncios para siempre.
+
+## Herramientas disponibles en la app Android
+1. **Proteger DNI (2 caras):** anverso y reverso en 1 hoja A4, barras opacas (nunca pixelado), malla diagonal anti-borrado, copia en gris, eliminación de metadatos EXIF/GPS, presets (Alquiler, Empleo, Hotel con aviso AEPD, Banco) y Asistente MRZ.
+2. **Ocultar datos:** anonimización local con etiquetas consistentes (`[IBAN 1]`, `[Nombre 1]`) y eliminación irreversible del texto original antes de subir documentos a ChatGPT o terceros.
+3. **Comprimir PDF:** ajuste por límite de sede (DGT 2 MB, Madrid 4 MB, CCAA 5 MB, Mercurio 6 MB, REG/SEPE/Seguridad Social/Becas/AEAT 10 MB) en PDF plano estándar.
+4. **Escanear a PDF:** escaneo multipágina con recorte automático y reordenación.
+5. **Unir PDF:** combina varios PDF y fotos conservando el texto seleccionable.
+6. **Dividir y extraer páginas:** extracción por miniaturas o rangos (`1-3, 7`).
+7. **Firmar PDF (manuscrita):** trazo vectorial suave reutilizable, con aviso si el PDF ya tiene firma digital.
+8. **Firma con certificado digital:** firma electrónica avanzada (PAdES) con certificado FNMT u otro reconocido instalado en Android, verificable en VALIDe y Adobe Acrobat.
+9. **Firma con DNIe por NFC:** firma electrónica avanzada (PAdES) leyendo el DNI electrónico por NFC con CAN y PIN (sin almacenar claves).
+
+## Versión Web y PWA
+- **Estado:** Próximamente (actualmente no disponible en navegador; anunciada en https://tramitespdf.app/herramientas/).
+- La firma con DNIe por NFC y los certificados del sistema seguirán requiriendo la app Android.
+
+## Guías y páginas principales
+- [Inicio](https://tramitespdf.app/)
+- [Herramientas Web (Próximamente)](https://tramitespdf.app/herramientas/)
+- [Guías prácticas](https://tramitespdf.app/guias/)
+- [Comprimir PDF a menos de 2 MB para la DGT](https://tramitespdf.app/guias/comprimir-pdf-menos-2-mb-dgt/)
+- [Límites de tamaño de sedes electrónicas](https://tramitespdf.app/guias/limites-tamano-pdf-sedes-electronicas/)
+- [Qué tapar del DNI para alquilar un piso](https://tramitespdf.app/guias/que-tapar-dni-alquiler-piso/)
+- [¿Puede un hotel pedir copia del DNI? (AEPD)](https://tramitespdf.app/guias/puede-hotel-pedir-copia-dni-aepd/)
+- [Qué poner en la marca de agua del DNI](https://tramitespdf.app/guias/que-poner-marca-de-agua-dni/)
+- [Firma manuscrita frente a firma con certificado](https://tramitespdf.app/guias/firma-manuscrita-vs-firma-certificado-digital/)
+- [Cómo firmar un PDF con certificado FNMT en el móvil](https://tramitespdf.app/guias/firmar-pdf-certificado-fnmt-movil/)
+- [Ocultar datos personales antes de subir un documento a una IA](https://tramitespdf.app/guias/ocultar-datos-personales-documento-ia-chatgpt/)
+- [Política de privacidad](https://tramitespdf.app/privacidad/)
+- [Aviso legal](https://tramitespdf.app/aviso-legal/)

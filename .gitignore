@@ -1,0 +1,8 @@
+.env/
+.env
+node_modules/
+.wrangler/
+.DS_Store
+.agents/
+__pycache__/
+*.pyc

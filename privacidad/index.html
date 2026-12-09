@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-ES">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,7 +9,9 @@
 <meta name="theme-color" content="#1D4ED8">
 <link rel="canonical" href="https://tramitespdf.app/privacidad/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/inter.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/plus_jakarta_sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
@@ -17,15 +19,57 @@
 <meta property="og:title" content="Política de privacidad | TrámitesPDF">
 <meta property="og:description" content="Política de privacidad de la app TrámitesPDF: qué datos trata, qué terceros intervienen (Google AdMob, UMP, Play Billing, ML Kit) y tus derechos RGPD.">
 <meta property="og:url" content="https://tramitespdf.app/privacidad/">
-<meta property="og:image" content="https://tramitespdf.app/favicon.svg">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://tramitespdf.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tramitespdf.app/og-image.png">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
-<header class="site"><div class="wrap">
-<a class="logo-tramites" href="/" aria-label="TrámitesPDF, ir al inicio"><span class="logo-word" aria-hidden="true"><span>tr<span class="tilde-a">a</span>mites</span></span><span class="logo-pill" aria-hidden="true"><span>PDF</span></span></a>
-<nav aria-label="Principal"><a href="/privacidad/">Privacidad</a></nav>
-</div></header>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo-tramites" href="/">
+      <span class="logo-word"><span>tr<span class="tilde-a">a</span>mites</span></span><span class="sr-only"> </span><span class="logo-pill"><span>PDF</span></span><span class="sr-only"> — Ir al inicio</span>
+    </a>
+
+    <nav id="site-nav" class="site-nav" aria-label="Principal" data-open="false">
+      <ul class="nav-list">
+        <li><a href="/#herramientas">Herramientas</a></li>
+        <li><a href="/herramientas/">Versión Web <span class="tag">Próximamente</span></a></li>
+        <li><a href="/guias/">Guías</a></li>
+        <li><a href="/privacidad/" aria-current="page">Privacidad</a></li>
+        <li><a href="/#preguntas">Preguntas</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambiar tema de color">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+        <span class="theme-label">Oscuro</span>
+      </button>
+
+      <a class="btn-play btn-sm header-cta" href="https://play.google.com/store/apps/details?id=es.tramitespdf.app" rel="noopener">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 2.7a1 1 0 0 0-1.5.86v16.88a1 1 0 0 0 1.5.86l15-8.44a1 1 0 0 0 0-1.72l-15-8.44Z"/></svg>
+        <span>Google Play</span>
+      </a>
+
+      <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú de navegación">
+        <svg class="icon menu-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon menu-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6l-12 12"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
 <main id="contenido" class="doc">
 <div class="wrap prose">
 <h1>Política de privacidad</h1>
@@ -88,13 +132,40 @@
 <p>Podemos actualizar esta política, por ejemplo si cambian los servicios que usa la app. Publicaremos la versión vigente en esta página con su fecha de actualización.</p>
 </div>
 </main>
-<footer class="site"><div class="wrap">
-<ul>
-<li><a href="/">Inicio</a></li>
-<li><a href="/privacidad/">Política de privacidad</a></li>
-<li><a href="mailto:contacto@tramitespdf.app">contacto@tramitespdf.app</a></li>
-</ul>
-<p>&copy; 2026 MRodas Digital. TrámitesPDF es una herramienta privada e independiente.</p>
-</div></footer>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-heading">TrámitesPDF</p>
+        <p>App Android 100 % offline para proteger tu DNI, comprimir PDF al límite de cada sede, ocultar datos y firmar con certificado FNMT o DNIe sin subir nada a la nube.</p>
+        <p class="mb-0"><a class="btn-play btn-sm" href="https://play.google.com/store/apps/details?id=es.tramitespdf.app" rel="noopener">Descargar en Google Play</a></p>
+      </div>
+      <div>
+        <p class="footer-heading">Secciones</p>
+        <ul class="footer-links">
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/herramientas/">Herramientas Web (Próximamente)</a></li>
+          <li><a href="/guias/">Guías de trámites</a></li>
+          <li><a href="/#preguntas">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Legal y contacto</p>
+        <ul class="footer-links">
+          <li><a href="/privacidad/">Política de privacidad</a></li>
+          <li><a href="/aviso-legal/">Aviso legal</a></li>
+          <li><a href="mailto:contacto@tramitespdf.app">contacto@tramitespdf.app</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>TrámitesPDF es una herramienta privada e independiente. No está afiliada, patrocinada ni avalada por la Policía Nacional, la FNMT, la AEPD, la DGT ni ningún organismo de la Administración Pública española.</p>
+      <p>&copy; 2026 MRodas Digital · Dominio oficial: <code>tramitespdf.app</code></p>
+    </div>
+  </div>
+</footer>
+
+<script src="/app.js" defer></script>
 </body>
 </html>

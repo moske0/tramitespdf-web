@@ -1,99 +1,901 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-ES">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TrámitesPDF: protege tu DNI y comprime tus PDF, sin nube</title>
-<meta name="description" content="Protege tu DNI antes de enviarlo. Sin nube, sin cuenta y sin suscripción. Comprime tus PDF al límite de cada sede electrónica, oculta datos personales, escanea, une, divide y firma, todo offline.">
+<title>TrámitesPDF: protege tu DNI y prepara tus PDF sin nube</title>
+<meta name="description" content="Protege tu DNI con marca de agua y barras opacas, comprime PDF a menos de 2 MB para la DGT, oculta datos antes de subirlos a una IA, une y firma con certificado FNMT o DNIe 100 % offline en Android.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#1D4ED8">
 <link rel="canonical" href="https://tramitespdf.app/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/inter.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/plus_jakarta_sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="TrámitesPDF">
-<meta property="og:title" content="TrámitesPDF: protege tu DNI y comprime tus PDF, sin nube">
-<meta property="og:description" content="Protege tu DNI antes de enviarlo. Sin nube, sin cuenta y sin suscripción. Comprime tus PDF al límite de cada sede electrónica, oculta datos personales, escanea, une, divide y firma, todo offline.">
+<meta property="og:title" content="TrámitesPDF: protege tu DNI y prepara tus PDF sin nube">
+<meta property="og:description" content="Protege tu DNI, comprime PDF al límite de la DGT o el SEPE, oculta datos personales y firma con certificado digital o DNIe sin subir nada a internet.">
 <meta property="og:url" content="https://tramitespdf.app/">
-<meta property="og:image" content="https://tramitespdf.app/favicon.svg">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://tramitespdf.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TrámitesPDF: app Android para proteger tu DNI y comprimir o firmar PDF 100 % offline">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TrámitesPDF: protege tu DNI y prepara tus PDF sin nube">
+<meta name="twitter:description" content="Funciona incluso en Modo Avión. 0 € suscripción. Protege tu DNI, comprime PDF a 2 MB, oculta datos y firma con FNMT o DNIe.">
+<meta name="twitter:image" content="https://tramitespdf.app/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://tramitespdf.app/#org",
+      "name": "MRodas Digital",
+      "url": "https://tramitespdf.app/",
+      "email": "contacto@tramitespdf.app",
+      "logo": "https://tramitespdf.app/apple-touch-icon.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tramitespdf.app/#website",
+      "url": "https://tramitespdf.app/",
+      "name": "TrámitesPDF",
+      "inLanguage": "es-ES",
+      "publisher": { "@id": "https://tramitespdf.app/#org" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://tramitespdf.app/#app",
+      "name": "TrámitesPDF: DNI Seguro y PDF",
+      "operatingSystem": "Android 8.0 o superior",
+      "applicationCategory": "UtilitiesApplication",
+      "inLanguage": "es-ES",
+      "description": "Aplicación Android para proteger el DNI en una hoja A4 con barras opacas y marca de agua, comprimir PDF al límite de sedes electrónicas españolas, ocultar datos personales, escanear, unir, dividir y firmar con certificado digital o DNIe por NFC, sin subir archivos a servidores.",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=es.tramitespdf.app",
+      "publisher": { "@id": "https://tramitespdf.app/#org" },
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "description": "Gratis con anuncios discretos y pase de 24 horas sin anuncios viendo un vídeo voluntario"
+        },
+        {
+          "@type": "Offer",
+          "price": "4.99",
+          "priceCurrency": "EUR",
+          "description": "Pago único opcional para quitar los anuncios para siempre"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://tramitespdf.app/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Es gratis o tiene suscripción?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TrámitesPDF es gratis y no tiene suscripciones ni pruebas de 3 días que luego cobran. Incluye anuncios discretos que nunca aparecen durante la cámara, en mitad de una tarea ni el primer día. Si necesitas trabajar sin interrupciones, puedes activar un pase de 24 horas viendo un vídeo voluntario o quitar los anuncios para siempre con un pago único de 4,99 €."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Mis documentos o mi DNI se suben a algún servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Todas las herramientas procesan los archivos directamente en tu teléfono Android. TrámitesPDF no tiene servidores propios ni cuentas de usuario y funciona incluso con el Modo Avión activado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia legal hay entre la firma manuscrita y la firma con certificado o DNIe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La firma dibujada con el dedo sirve para autorizaciones cotidianas o acuerdos entre particulares, pero no equivale a un certificado ante la Administración. Para trámites en sedes electrónicas, TrámitesPDF ofrece firma electrónica avanzada (PAdES) con tu certificado de la FNMT u otro reconocido instalado en el móvil, o con tu DNIe por NFC, verificable en VALIDe y Adobe Acrobat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sirve para la DGT, SEPE, Extranjería o mi comunidad autónoma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Incluye ajustes orientados a los límites habituales de cada sede (2 MB para la DGT, 4 MB en Madrid, 5 MB en comunidades autónomas, 6 MB en Extranjería Mercurio y 10 MB en REG, SEPE, Seguridad Social y Becas) y genera PDF planos estándar sin carteras PDF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué permisos pide la app en Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo solicita NFC cuando utilizas la firma con DNI electrónico. Para abrir y guardar archivos emplea el selector nativo de Android sin pedir acceso general a tu almacenamiento, y para escanear abre el escáner del sistema."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay versión para ordenador o para iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Próximamente. Estamos preparando la versión web y aplicación instalable (PWA) para navegador en ordenador y iPhone, procesando los archivos localmente en tu navegador. Por limitaciones técnicas de los navegadores, la firma con DNIe por NFC y los certificados instalados en el sistema seguirán requiriendo la app de Android."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
-<header class="site"><div class="wrap">
-<a class="logo-tramites" href="/" aria-label="TrámitesPDF, ir al inicio"><span class="logo-word" aria-hidden="true"><span>tr<span class="tilde-a">a</span>mites</span></span><span class="logo-pill" aria-hidden="true"><span>PDF</span></span></a>
-<nav aria-label="Principal"><a href="/privacidad/">Privacidad</a></nav>
-</div></header>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo-tramites" href="/">
+      <span class="logo-word"><span>tr<span class="tilde-a">a</span>mites</span></span><span class="sr-only"> </span><span class="logo-pill"><span>PDF</span></span><span class="sr-only"> — Ir al inicio</span>
+    </a>
+
+    <nav id="site-nav" class="site-nav" aria-label="Principal" data-open="false">
+      <ul class="nav-list">
+        <li><a href="#herramientas">Herramientas</a></li>
+        <li><a href="/herramientas/">Versión Web <span class="tag">Próximamente</span></a></li>
+        <li><a href="/guias/">Guías</a></li>
+        <li><a href="/privacidad/">Privacidad</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambiar tema de color">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+        <span class="theme-label">Oscuro</span>
+      </button>
+
+      <a class="btn-play btn-sm header-cta" href="https://play.google.com/store/apps/details?id=es.tramitespdf.app" rel="noopener">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 2.7a1 1 0 0 0-1.5.86v16.88a1 1 0 0 0 1.5.86l15-8.44a1 1 0 0 0 0-1.72l-15-8.44Z"/></svg>
+        <span>Google Play</span>
+      </a>
+
+      <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú de navegación">
+        <svg class="icon menu-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="icon menu-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6l-12 12"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
 <main id="contenido">
-<div class="wrap">
-<div class="hero">
-<p class="badge">100% offline &middot; Sin nube</p>
-<h1>Protege tu DNI antes de enviarlo</h1>
-<p class="lead">Sin nube, sin cuenta y sin suscripción. TrámitesPDF prepara tus documentos para los trámites en España directamente en tu móvil Android.</p>
-<p><button class="btn" type="button" disabled aria-disabled="true">Próximamente en Google Play</button></p>
-<p class="note">La app todavía no está publicada en Google Play.</p>
-</div>
+  <!-- 1. Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="badge">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          <span>100 % offline · Sin nube</span>
+        </p>
+        <h1 id="hero-title">Protege tu DNI antes de enviarlo</h1>
+        <p class="hero-lead">Sin nube, sin cuenta y sin suscripción. Prepara tu DNI en una hoja A4, comprime PDF al límite de la DGT o el SEPE, oculta datos antes de usar una IA y firma con certificado FNMT o DNIe directamente desde tu móvil Android.</p>
 
-<section aria-labelledby="funciones">
-<h2 id="funciones">Todas las herramientas para tus trámites</h2>
-<ul class="grid">
-<li class="card"><h3>Proteger DNI (2 caras)</h3><p>Anverso y reverso en una sola hoja A4, con barras opacas sobre los datos que no hace falta enseñar, marca de agua y sin metadatos EXIF ni ubicación GPS.</p></li>
-<li class="card"><h3>Ocultar datos <span class="tag">En desarrollo</span></h3><p>Tapa nombres, DNI, IBAN, direcciones o caras de cualquier PDF o foto antes de enviarlo o subirlo a una IA. La app te sugiere los datos personales que encuentra y lo tapado no se puede recuperar.</p></li>
-<li class="card"><h3>Comprimir PDF</h3><p>Reduce el PDF hasta el límite de cada sede electrónica: DGT 2 MB, CCAA 4-5 MB, REG 10 MB.</p></li>
-<li class="card"><h3>Escanear a PDF</h3><p>Escanea varias páginas con la cámara del móvil, ordénalas y obtén un PDF listo para adjuntar.</p></li>
-<li class="card"><h3>Unir PDF</h3><p>Junta varios PDF y fotos en un solo documento, en el orden que elijas. El texto se conserva tal cual: no se convierte en imagen.</p></li>
-<li class="card"><h3>Dividir y extraer páginas</h3><p>Quédate solo con las páginas que necesitas (por ejemplo «1-3, 7») o separa el PDF en varios archivos.</p></li>
-<li class="card"><h3>Firmar PDF</h3><p>Dibuja tu firma con el dedo, colócala donde quieras y añade la fecha. Si el PDF ya tiene firma digital (PAdES), la app te avisa antes de modificarlo.</p></li>
-<li class="card"><h3>Firma con certificado digital <span class="tag">En desarrollo</span></h3><p>Firma electrónica avanzada con tu certificado de la FNMT (u otro reconocido) instalado en el móvil. Se puede comprobar en VALIDe o en Adobe Acrobat.</p></li>
-<li class="card"><h3>Firma con DNIe por NFC <span class="tag">En desarrollo</span></h3><p>Acerca tu DNI electrónico al móvil, introduce el CAN y el PIN, y firma el documento con el certificado de tu DNI.</p></li>
-</ul>
-</section>
+        <div class="hero-actions">
+          <a class="btn-play" href="https://play.google.com/store/apps/details?id=es.tramitespdf.app" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 2.7a1 1 0 0 0-1.5.86v16.88a1 1 0 0 0 1.5.86l15-8.44a1 1 0 0 0 0-1.72l-15-8.44Z"/></svg>
+            <span>Descargar gratis en Google Play</span>
+          </a>
+          <a class="btn-secondary" href="/herramientas/">Versión Web / iPhone <span class="tag">Próximamente</span></a>
+        </div>
 
-<section aria-labelledby="ordenador">
-<h2 id="ordenador">También en tu ordenador <span class="tag">Próximamente</span></h2>
-<p>Después del lanzamiento de la app llegará la versión web: funcionará en el navegador del portátil o del ordenador de sobremesa y se podrá instalar como aplicación, también en iPhone. Con la misma promesa: tus archivos se procesan en tu dispositivo y no se suben a ningún servidor.</p>
-</section>
+        <ul class="hero-proof">
+          <li>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Funciona en Modo Avión</span>
+          </li>
+          <li>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>0 € suscripción</span>
+          </li>
+          <li>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Android 8.0 o superior</span>
+          </li>
+        </ul>
+      </div>
 
-<section aria-labelledby="avion">
-<div class="offline">
-<h2 id="avion">Funciona en Modo Avión: tus documentos nunca salen del móvil</h2>
-<p>La app no tiene servidores ni cuenta de usuario. Tus documentos, las fotos de tu DNI, tus firmas y tus certificados se procesan y se guardan solo en tu dispositivo. Puedes comprobarlo activando el Modo Avión antes de usarla.</p>
-</div>
-</section>
+      <!-- Simulador visual interactivo de DNI ficticio protegido (sin capturas de UI de la app) -->
+      <div class="specimen-shell" aria-labelledby="dni-demo-title">
+        <div class="specimen-top">
+          <span id="dni-demo-title" class="specimen-title">Simulación: DNI de ejemplo en 1 hoja A4</span>
+          <span class="chip">Datos 100 % ficticios</span>
+        </div>
 
-<section aria-labelledby="limites">
-<h2 id="limites">Límites de tamaño por organismo</h2>
-<div class="table-wrap">
-<table>
-<caption>Valores orientativos; verifica siempre los requisitos vigentes de la entidad receptora.</caption>
-<thead><tr><th scope="col">Organismo / sede</th><th scope="col">Límite orientativo</th></tr></thead>
-<tbody>
-<tr><th scope="row">DGT</th><td class="mb">2 MB</td></tr>
-<tr><th scope="row">Madrid</th><td class="mb">4 MB</td></tr>
-<tr><th scope="row">Andalucía, Cataluña, País Vasco</th><td class="mb">5 MB</td></tr>
-<tr><th scope="row">Extranjería (Mercurio)</th><td class="mb">6 MB</td></tr>
-<tr><th scope="row">REG, SEPE, Seguridad Social, Becas</th><td class="mb">10 MB por fichero</td></tr>
-</tbody>
-</table>
-</div>
-<p class="note">Los límites cambian con el tiempo y según el trámite. Son orientativos y no constituyen asesoramiento jurídico vinculante.</p>
-</section>
+        <div class="preset-tabs" role="group" aria-label="Elegir caso de uso para el DNI de ejemplo">
+          <button class="preset-btn" type="button" data-dni-preset="alquiler" aria-pressed="true">Alquiler</button>
+          <button class="preset-btn" type="button" data-dni-preset="empleo" aria-pressed="false">Empleo</button>
+          <button class="preset-btn" type="button" data-dni-preset="hotel" aria-pressed="false">Hotel (AEPD)</button>
+          <button class="preset-btn" type="button" data-dni-preset="banco" aria-pressed="false">Banco</button>
+          <button class="preset-btn" type="button" data-dni-preset="sin-proteger" aria-pressed="false">Sin proteger</button>
+        </div>
 
-<section aria-labelledby="independencia">
-<h2 id="independencia">Independencia institucional</h2>
-<p class="legal">TrámitesPDF es una herramienta privada e independiente de digitalización y edición local de documentos. No está afiliada, patrocinada ni avalada por la Policía Nacional, la FNMT, la AEPD, la DGT ni ningún organismo de la Administración Pública española.</p>
-</section>
-</div>
+        <div id="dni-a4-sheet" class="a4-sheet" data-active-preset="alquiler">
+          <div class="dni-cards">
+            <div class="dni-face">
+              <div class="dni-face-label"><span>ANVERSO EJEMPLO</span><span>A4</span></div>
+              <div class="dni-front-body">
+                <div class="dni-avatar redact-box" data-redact="photo" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+                </div>
+                <div class="dni-fields">
+                  <div class="dni-field">
+                    <span class="dni-field-k">Apellidos y nombre</span>
+                    <span class="dni-field-v">ESPAÑOLA ESPAÑOLA, CARMEN</span>
+                  </div>
+                  <div class="dni-field">
+                    <span class="dni-field-k">N.º Documento / Validez</span>
+                    <span class="dni-field-v">00000000T · 01 01 2032</span>
+                  </div>
+                  <div class="dni-field">
+                    <span class="dni-field-k">N.º Soporte (sensible)</span>
+                    <span class="dni-field-v redact-box" data-redact="support">AAA000000</span>
+                  </div>
+                </div>
+              </div>
+              <div class="dni-sign">
+                <span>Firma titular</span>
+                <span class="dni-sign-mark redact-box" data-redact="signature">Carmen E.</span>
+              </div>
+            </div>
+
+            <div class="dni-face">
+              <div class="dni-face-label"><span>REVERSO EJEMPLO</span><span>SIN EXIF</span></div>
+              <div class="dni-fields">
+                <div class="dni-field">
+                  <span class="dni-field-k">Domicilio (sensible)</span>
+                  <span class="dni-field-v redact-box" data-redact="address">C/ EJEMPLO FICTICIO 14, MADRID</span>
+                </div>
+                <div class="dni-field">
+                  <span class="dni-field-k">Hijo/a de (sensible)</span>
+                  <span class="dni-field-v redact-box" data-redact="parents">MANUEL / LUCÍA</span>
+                </div>
+              </div>
+              <div class="dni-mrz redact-box" data-redact="mrz">
+                IDESPAAA0000000&lt;00000000T&lt;&lt;&lt;&lt;&lt;<br>
+                9001012F3201019ESP&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;4<br>
+                ESPANOLA&lt;ESPANOLA&lt;&lt;CARMEN&lt;&lt;&lt;&lt;&lt;
+              </div>
+            </div>
+          </div>
+
+          <div class="dni-watermark-overlay" aria-hidden="true">
+            <span id="dni-watermark-text" class="dni-watermark-text">SOLO PARA ALQUILER · INMOBILIARIA · 09/12/2026 · NO VÁLIDO PARA OTROS USOS</span>
+          </div>
+        </div>
+
+        <div class="specimen-status" aria-live="polite">
+          <div id="dni-mrz-note" class="status-line">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            <span><strong>Asistente MRZ activo:</strong> como ocultaste el n.º de soporte en el anverso, la banda MRZ del reverso también queda tapada con barra opaca.</span>
+          </div>
+          <div id="dni-aepd-note" class="status-line is-warning" hidden>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+            <span><strong>Aviso AEPD:</strong> un hotel no puede quedarse copia o escaneo de tu DNI; solo puede comprobarlo visualmente y tomar los datos del registro.</span>
+          </div>
+          <div id="dni-exposed-note" class="status-line is-danger" hidden>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></svg>
+            <span><strong>Riesgo alto:</strong> foto original con firma, n.º de soporte, domicilio, banda MRZ legible y metadatos EXIF/GPS expuestos.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Las 9 herramientas de la app Android (todas en producción) -->
+  <section id="herramientas" class="section section-muted" aria-labelledby="funciones-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="funciones-title">9 herramientas pensadas para trámites reales en España</h2>
+        <p>Todas incluidas en la app de Android desde el primer día, procesando tus archivos en el móvil sin conexión ni registro.</p>
+      </div>
+
+      <div class="tool-groups">
+        <div>
+          <p class="tool-group-label">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>Protección de identidad y privacidad</span>
+          </p>
+          <div class="grid-2">
+            <article class="card card-featured">
+              <div class="card-head">
+                <span class="card-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="11.5" r="2"/><path d="M13 10h5M13 14h4"/></svg>
+                </span>
+                <h3>1. Proteger DNI (2 caras)</h3>
+              </div>
+              <p>Coloca anverso y reverso en un solo A4 con detección automática de esquinas. Aplica barras opacas irreversibles (nunca pixelado), malla diagonal anti-borrado, copia en gris, eliminación de metadatos EXIF/GPS, presets por sector y Asistente MRZ.</p>
+              <div class="card-meta">
+                <span class="chip">Alquiler · Empleo · Hotel · Banco</span>
+                <span class="chip">Sin EXIF ni GPS</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <span class="card-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><path d="m1 1 22 22"/></svg>
+                </span>
+                <h3>2. Ocultar datos</h3>
+              </div>
+              <p>Detecta y tapa en cualquier PDF o foto DNI/NIE, IBAN, tarjetas, Seguridad Social, matrículas, caras, QR o apellidos que busques. Genera un archivo nuevo con etiquetas consistentes como <code>[IBAN 1]</code> y sin texto oculto recuperable debajo.</p>
+              <div class="card-meta">
+                <span class="chip">Ideal antes de usar IA</span>
+                <span class="chip">Revisión local</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div>
+          <p class="tool-group-label">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+            <span>Tamaño, escaneo y organización de PDF</span>
+          </p>
+          <div class="grid-2">
+            <article class="card">
+              <div class="card-head">
+                <span class="card-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg>
+                </span>
+                <h3>3. Comprimir PDF</h3>
+              </div>
+              <p>Ajusta tu PDF con un toque al límite de la sede que necesites (DGT 2 MB, Madrid 4 MB, CCAA 5 MB, REG 10 MB). Nunca devuelve un archivo mayor que el original, mantiene legibilidad desde 150 ppp y genera PDF plano sin carteras PDF.</p>
+              <div class="card-meta">
+                <span class="chip">Antes y después visible</span>
+                <span class="chip">Compatible REG</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <span class="card-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg>
+                </span>
+                <h3>4. Escanear a PDF</h3>
+              </div>
+              <p>Digitaliza varias páginas seguidas con recorte automático usando el escáner nativo de tu móvil, reordénalas a tu gusto y obtén un único PDF limpio listo para adjuntar, sin marcas de agua ni límites diarios.</p>
+              <div class="card-meta">
+                <span class="chip">Multipágina</span>
+                <span class="chip">Sin marca de agua</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <span class="card-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="12" rx="1.5"/><rect x="13" y="8" width="8" height="12" rx="1.5"/><path d="M11 10h2"/></svg>
+                </span>
+                <h3>5. Unir PDF</h3>
+              </div>
+              <p>Combina nóminas, contrato de trabajo, vida laboral y DNI en un único PDF respetando el orden que elijas. Conserva el texto original seleccionable y buscable sin rasterizar las páginas como imágenes.</p>
+              <div class="card-meta">
+                <span class="chip">PDF y fotos</span>
+                <span class="chip">Conserva texto</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <span class="card-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+                </span>
+                <h3>6. Dividir y extraer páginas</h3>
+              </div>
+              <p>Elige mediante miniaturas o rangos tipo <code>1-3, 7</code> para quedarte solo con las páginas exactas que te piden en un trámite, o separa un PDF largo en varios archivos individuales.</p>
+              <div class="card-meta">
+                <span class="chip">Rangos 1-3, 7</span>
+                <span class="chip">Miniaturas visuales</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div>
+          <p class="tool-group-label">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+            <span>Firma de documentos en tres niveles</span>
+          </p>
+          <div class="grid-3">
+            <article class="card">
+              <div class="card-head">
+                <span class="card-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c2.5-4 4.5-6 6-3s3 5 5.5 1 4-6 6.5-2"/><path d="M3 20h18"/></svg>
+                </span>
+                <h3>7. Firmar PDF (manuscrita)</h3>
+              </div>
+              <p>Dibuja tu firma vectorial suave con el dedo, guárdala para reutilizarla, añade la fecha o repítela en todas las páginas. Avisa automáticamente si el PDF ya contiene una firma digital antes de modificarlo.</p>
+              <div class="card-meta">
+                <span class="chip">Trazo vectorial</span>
+                <span class="chip">Aviso PAdES</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <span class="card-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </span>
+                <h3>8. Firma con certificado digital</h3>
+              </div>
+              <p>Firma electrónica avanzada (PAdES) usando tu certificado de la FNMT u otro reconocido instalado en Android, con sello visible o invisible y verificable en VALIDe y Adobe Acrobat. La app nunca ve tu contraseña.</p>
+              <div class="card-meta">
+                <span class="chip">FNMT · PAdES</span>
+                <span class="chip">Comprobable en VALIDe</span>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <span class="card-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36M9.46 6.21a11.76 11.76 0 0 1 0 11.58M12.91 4.1a15.91 15.91 0 0 1 .01 15.8M16.37 2a20.16 20.16 0 0 1 0 20"/></svg>
+                </span>
+                <h3>9. Firma con DNIe por NFC</h3>
+              </div>
+              <p>Acerca tu DNI electrónico a la parte trasera del móvil, introduce el CAN de 6 dígitos y tu PIN, y firma al instante con firma electrónica avanzada. Ni el CAN ni el PIN se guardan ni salen de tu dispositivo.</p>
+              <div class="card-meta">
+                <span class="chip">NFC directo</span>
+                <span class="chip">Sin ordenador</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Destacado DNI: detalle técnico y presets -->
+  <section id="proteger-dni" class="section" aria-labelledby="dni-section-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="dni-section-title">Por qué una marca de agua en una esquina no basta</h2>
+        <p>Cuando envías una foto normal del DNI por WhatsApp o correo a una inmobiliaria o un particular, entregas dos caras con tu firma manuscrita, el número de soporte, la banda MRZ donde ese número se repite, y hasta la ubicación GPS oculta en los metadatos EXIF de la cámara.</p>
+        <ul class="check-list">
+          <li>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Barras opacas, nunca pixelado:</strong> el pixelado puede reconstruirse con algoritmos; las barras negras sólidas eliminan la información visual por completo.</span>
+          </li>
+          <li>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Asistente MRZ automático:</strong> si ocultas el número de soporte en el anverso, la app te avisa para tapar también la banda MRZ del reverso donde vuelve a aparecer en texto claro.</span>
+          </li>
+          <li>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Presets adaptados a cada gestión:</strong> elige entre Alquiler, Empleo/Colegio, Hotel (con aviso del criterio de la AEPD) o Banco (copia íntegra conforme a la ley de prevención del blanqueo).</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>Guías sobre protección del DNI</h3>
+        <p>Consulta qué datos conviene ocultar según el trámite y qué texto poner en la marca de agua.</p>
+        <ul class="check-list">
+          <li>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <a href="/guias/que-tapar-dni-alquiler-piso/">Qué tapar del DNI para alquilar un piso</a>
+          </li>
+          <li>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <a href="/guias/puede-hotel-pedir-copia-dni-aepd/">¿Puede un hotel pedirme copia del DNI? (Criterio AEPD)</a>
+          </li>
+          <li>
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <a href="/guias/que-poner-marca-de-agua-dni/">Qué poner exactamente en la marca de agua del DNI</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Destacado Comprimir + Tabla de límites por sede -->
+  <section id="comprimir" class="section section-muted" aria-labelledby="limites-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="limites-title">Comprime tu PDF al límite exacto de cada sede electrónica</h2>
+        <p>En lugar de probar a ciegas en webs que te limitan a dos archivos al día, elige la sede de destino y deja el documento listo por debajo del máximo permitido, sin bajar de una resolución legible y sin crear carteras PDF que el Registro Electrónico General rechaza.</p>
+
+        <div class="sede-tabs" role="group" aria-label="Probar límite orientativo por sede">
+          <button class="sede-btn" type="button" data-sede-btn="dgt" aria-pressed="true">DGT (2 MB)</button>
+          <button class="sede-btn" type="button" data-sede-btn="madrid" aria-pressed="false">Madrid (4 MB)</button>
+          <button class="sede-btn" type="button" data-sede-btn="ccaa" aria-pressed="false">CCAA (5 MB)</button>
+          <button class="sede-btn" type="button" data-sede-btn="mercurio" aria-pressed="false">Mercurio (6 MB)</button>
+          <button class="sede-btn" type="button" data-sede-btn="reg" aria-pressed="false">REG / SEPE (10 MB)</button>
+        </div>
+
+        <div id="sede-meter" class="meter-box" data-sede="dgt" aria-live="polite">
+          <div class="meter-numbers">
+            <span id="sede-before" class="meter-before mono">8,42 MB</span>
+            <span id="sede-after" class="meter-after mono">1,74 MB (−79 %)</span>
+          </div>
+          <div class="meter-track" aria-hidden="true">
+            <div class="meter-fill"></div>
+          </div>
+          <p id="sede-caption" class="meter-caption">Ajustado al límite de la DGT (2 MB) · Resolución legible ≥ 150 ppp · PDF plano estándar.</p>
+        </div>
+
+        <p><a href="/guias/comprimir-pdf-menos-2-mb-dgt/">Cómo bajar un PDF a menos de 2 MB para la DGT paso a paso</a></p>
+      </div>
+
+      <div>
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="tabla-limites-caption">
+          <table>
+            <caption id="tabla-limites-caption">Límites orientativos por organismo en España. Verifica siempre los requisitos vigentes de la entidad receptora.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Organismo / sede</th>
+                <th scope="col">Límite orientativo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-sede-row="dgt" class="is-highlighted">
+                <th scope="row">DGT (Dirección General de Tráfico)</th>
+                <td class="mb">2 MB</td>
+              </tr>
+              <tr data-sede-row="madrid">
+                <th scope="row">Comunidad de Madrid</th>
+                <td class="mb">4 MB</td>
+              </tr>
+              <tr data-sede-row="ccaa">
+                <th scope="row">Andalucía, Cataluña, País Vasco</th>
+                <td class="mb">5 MB</td>
+              </tr>
+              <tr data-sede-row="mercurio">
+                <th scope="row">Extranjería (Mercurio)</th>
+                <td class="mb">6 MB</td>
+              </tr>
+              <tr data-sede-row="reg">
+                <th scope="row">REG, SEPE, Seguridad Social, Becas, AEAT</th>
+                <td class="mb">10 MB por fichero</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Valores orientativos sujetos a cambios según cada convocatoria o sede electrónica; no constituyen asesoramiento jurídico vinculante. <a href="/guias/limites-tamano-pdf-sedes-electronicas/">Ver tabla ampliada de sedes</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Destacado Ocultar datos / IA -->
+  <section id="ocultar-datos" class="section" aria-labelledby="ia-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="ia-title">Tapa tus datos antes de subir un documento a una IA</h2>
+        <p>¿Quieres resumir un contrato de alquiler, revisar una nómina o entender un informe médico con ChatGPT o cualquier asistente? No hace falta entregar tu nombre real, tu DNI ni tu IBAN a servidores externos.</p>
+        <p>TrámitesPDF localiza datos personales dentro del propio móvil y los sustituye por etiquetas coherentes como <code>[Nombre 1]</code> o <code>[IBAN 1]</code>, generando un PDF limpio sin el texto original ni metadatos ocultos debajo de los recuadros negros.</p>
+
+        <div class="callout callout-warning">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+          <div><strong>Aviso honesto:</strong> la detección automática ayuda, pero no es infalible. Revisa siempre el documento resultante antes de compartirlo o subirlo a cualquier plataforma. <a href="/guias/ocultar-datos-personales-documento-ia-chatgpt/">Leer guía completa</a>.</div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="redact-tabs" role="group" aria-label="Comparar documento original frente a PDF anonimizado">
+          <button class="redact-tab" type="button" data-redact-btn="clean" aria-pressed="true">PDF listo para IA</button>
+          <button class="redact-tab" type="button" data-redact-btn="raw" aria-pressed="false">Original sin tapar</button>
+        </div>
+
+        <div id="ai-doc-specimen" class="doc-specimen" data-redact-mode="clean" aria-live="polite">
+          <p>Contrato de arrendamiento suscrito por <span class="pii-token pii-clean">[Nombre 1]</span><span class="pii-token pii-raw">Carmen Española Española</span>, con documento <span class="pii-token pii-clean">[DNI 1]</span><span class="pii-token pii-raw">00000000T</span> y domicilio a efectos de notificaciones en <span class="pii-token pii-clean">[Dirección 1]</span><span class="pii-token pii-raw">C/ Ejemplo Ficticio 14, Madrid</span>.</p>
+          <p>La renta mensual se abonará mediante transferencia a la cuenta <span class="pii-token pii-clean">[IBAN 1]</span><span class="pii-token pii-raw">ES00 0000 0000 00 0000000000</span>. Para consultas telefónicas contactar en el <span class="pii-token pii-clean">[Teléfono 1]</span><span class="pii-token pii-raw">600 000 000</span>.</p>
+        </div>
+        <p class="note">Además de la detección automática, puedes escribir un apellido o palabra concreta para tapar todas sus apariciones de golpe.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Tres niveles de firma -->
+  <section id="firmas" class="section section-muted" aria-labelledby="firmas-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="firmas-title">Firma cada documento con el nivel que realmente necesita</h2>
+        <p>No todos los trámites requieren certificado digital, pero un trazo dibujado en pantalla tampoco sirve ante la Administración. Conoce la diferencia antes de enviar tu archivo.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>Firma manuscrita</h3>
+          <p><strong>Para:</strong> acuerdos privados, autorizaciones escolares, partes o documentos que no exigen certificado electrónico.</p>
+          <p>Dibuja con el dedo en trazo vectorial, añade fecha y colócalo en una o en todas las páginas. Avisa antes si el PDF ya lleva firma digital para no invalidarla.</p>
+          <div class="card-meta"><span class="chip">Uso cotidiano</span></div>
+        </article>
+
+        <article class="card">
+          <h3>Certificado digital (FNMT)</h3>
+          <p><strong>Para:</strong> trámites oficiales ante Hacienda, SEPE, DGT, Seguridad Social o registros electrónicos.</p>
+          <p>Aplica <strong>firma electrónica avanzada (PAdES)</strong> con el certificado instalado en Android. La selección ocurre en la ventana del sistema: la app nunca ve tu contraseña.</p>
+          <div class="card-meta"><span class="chip">Comprobable en VALIDe</span></div>
+        </article>
+
+        <article class="card">
+          <h3>DNIe por NFC</h3>
+          <p><strong>Para:</strong> firmar con validez ante la Administración aunque no tengas ningún certificado descargado en el teléfono.</p>
+          <p>Acerca tu DNI electrónico al lector NFC del móvil, introduce CAN y PIN y firma localmente. Tus claves se usan solo durante la firma y nunca se almacenan.</p>
+          <div class="card-meta"><span class="chip">Firma electrónica avanzada</span></div>
+        </article>
+      </div>
+
+      <p class="note">¿Dudas sobre cuál utilizar? Lee <a href="/guias/firma-manuscrita-vs-firma-certificado-digital/">Firma manuscrita frente a firma con certificado</a> y <a href="/guias/firmar-pdf-certificado-fnmt-movil/">Cómo firmar un PDF con el certificado de la FNMT en el móvil</a>.</p>
+    </div>
+  </section>
+
+  <!-- 7. Privacidad comprobable + Permisos -->
+  <section id="privacidad-offline" class="section" aria-labelledby="avion-title">
+    <div class="wrap">
+      <div class="offline-banner">
+        <h2 id="avion-title">Actívala en Modo Avión y compruébalo tú mismo</h2>
+        <p>En muchas webs y apps de PDF tienes que creer la promesa de que «borran el archivo tras procesarlo». En TrámitesPDF todas las herramientas de documentos funcionan sin conexión: tus archivos, las fotos de tu DNI, tus firmas y tus certificados se quedan siempre en tu dispositivo, sin cuentas de usuario ni copia automática en la nube de Android.</p>
+      </div>
+
+      <div class="grid-3 mt-lg">
+        <article class="card">
+          <h3>Solo NFC cuando usas el DNIe</h3>
+          <p>La app no solicita acceso general a tus archivos, ni a tu ubicación, ni a tus contactos. Incluso para escanear abre el escáner nativo del sistema.</p>
+        </article>
+        <article class="card">
+          <h3>Selector nativo de archivos</h3>
+          <p>Tú decides documento por documento qué archivo abres y dónde lo guardas usando el selector oficial de Android.</p>
+        </article>
+        <article class="card">
+          <h3>Cero analítica en la app</h3>
+          <p>Sin telemetría de uso ni informes de fallos ocultos. Los detalles completos sobre anuncios opcionales y RGPD están en nuestra <a href="/privacidad/">Política de privacidad</a>.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Modelo honesto: Sin suscripciones -->
+  <section id="precio" class="section section-muted" aria-labelledby="precio-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="precio-title">0 € de suscripción y sin pruebas trampa</h2>
+        <p>Necesitas preparar un trámite puntual sin encontrarte una suscripción anual automática a los tres días ni un sello de publicidad tapando tu propio documento.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="card">
+          <h3>TrámitesPDF en Android</h3>
+          <p class="price-figure">Gratis · 0 €/mes</p>
+          <p>Todas las herramientas disponibles con anuncios discretos respetuosos: nunca aparecen al usar la cámara, nunca cortan una tarea a medias y nunca salen el primer día.</p>
+          <ul class="check-list mt-sm">
+            <li>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span><strong>Pase 24 h sin anuncios:</strong> ve un vídeo voluntario cuando tengas un trámite largo y trabaja sin pausas durante todo un día.</span>
+            </li>
+            <li>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span><strong>Quitar anuncios para siempre — 4,99 €:</strong> pago único opcional en Google Play, sin renovaciones ni cuotas mensuales.</span>
+            </li>
+            <li>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span><strong>Tus documentos son tuyos:</strong> ninguna herramienta añade marcas de agua publicitarias de la app a tus PDF.</span>
+            </li>
+          </ul>
+          <div class="mt-md">
+            <a class="btn-play" href="https://play.google.com/store/apps/details?id=es.tramitespdf.app" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 2.7a1 1 0 0 0-1.5.86v16.88a1 1 0 0 0 1.5.86l15-8.44a1 1 0 0 0 0-1.72l-15-8.44Z"/></svg>
+              <span>Descargar en Google Play</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Frente a las apps habituales de PDF</h3>
+          <ul class="check-list">
+            <li>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span><strong>Procesamiento local</strong> frente a subir tu DNI y nóminas a servidores remotos.</span>
+            </li>
+            <li>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span><strong>Pago único opcional de 4,99 €</strong> frente a suscripciones de 30 € a 70 € al año tras pruebas de 3 días.</span>
+            </li>
+            <li>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span><strong>Límites de España integrados</strong> (DGT, REG, SEPE, FNMT, DNIe) frente a utilidades genéricas.</span>
+            </li>
+            <li>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span><strong>Cero cuentas obligatorias</strong> frente a registros forzosos antes de descargar tu propio archivo.</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. También en tu ordenador / Versión web Próximamente -->
+  <section id="version-web" class="section" aria-labelledby="ordenador-title">
+    <div class="wrap">
+      <div class="web-upcoming">
+        <div>
+          <h2 id="ordenador-title">También en tu ordenador e iPhone <span class="tag tag-amber">Próximamente</span></h2>
+          <p>La herramienta web de TrámitesPDF aún no está disponible: estamos construyendo la versión para navegador (Windows, Mac, Linux y PWA instalable en iPhone) bajo la misma promesa de privacidad.</p>
+          <p class="mb-0">Cuando se lance, los archivos se procesarán dentro de tu propio navegador en un entorno aislado sin subir documentos a ningún servidor. Por limitaciones técnicas de los navegadores, la firma con DNIe por NFC y los certificados del sistema seguirán siendo exclusivos de la app Android.</p>
+        </div>
+        <div>
+          <a class="btn-secondary" href="/herramientas/">Ver qué incluirá la versión Web</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Preguntas frecuentes -->
+  <section id="preguntas" class="section section-muted" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">Preguntas frecuentes</h2>
+        <p>Respuestas directas sobre privacidad, precios, permisos y validez de cada tipo de firma.</p>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            <span>¿Es gratis o tiene suscripción?</span>
+          </summary>
+          <div class="faq-body">
+            <p>Es gratis y no tiene suscripciones ni pruebas de 3 días que luego cobran. Incluye anuncios discretos (nunca durante la cámara, nunca a mitad de una tarea ni el primer día). Si necesitas trabajar sin interrupciones, puedes activar un pase gratuito de 24 horas viendo un vídeo voluntario o quitar los anuncios para siempre con un pago único de 4,99 €.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            <span>¿Mis documentos o mi DNI se suben a algún sitio?</span>
+          </summary>
+          <div class="faq-body">
+            <p>No. La app no tiene servidores propios ni cuentas de usuario. Tus documentos, las fotos de tu DNI, tus firmas y tus certificados se procesan y guardan únicamente en tu móvil Android, y puedes comprobarlo activando el Modo Avión.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            <span>¿La firma tiene validez legal?</span>
+          </summary>
+          <div class="faq-body">
+            <p>Depende de cuál elijas. La firma dibujada con el dedo es práctica para autorizaciones cotidianas o acuerdos entre particulares, pero no equivale a un certificado digital. La firma con tu certificado de la FNMT (u otro reconocido instalado en Android) y la firma con DNIe por NFC generan una <strong>firma electrónica avanzada (PAdES)</strong> comprobable en VALIDe y Adobe Acrobat para presentar documentos ante la Administración.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            <span>¿Sirve para cualquier sede electrónica?</span>
+          </summary>
+          <div class="faq-body">
+            <p>Sí. Permite comprimir hacia el límite habitual de cada organismo (2 MB para DGT, 4 MB Madrid, 5 MB CCAA, 6 MB Extranjería Mercurio y 10 MB para REG, SEPE, Seguridad Social o Becas) generando siempre un PDF plano estándar, sin carteras PDF. Los límites son orientativos: comprueba siempre el requisito vigente de la sede receptora.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            <span>¿Qué permisos pide en Android?</span>
+          </summary>
+          <div class="faq-body">
+            <p>Solo pide permiso NFC cuando vas a firmar con el DNI electrónico. No pide acceso general a tus archivos (usa el selector nativo del sistema), ni ubicación, ni contactos, y el escáner utiliza el módulo del sistema cuando decides escanear.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            <span>¿Hay versión para iPhone o para ordenador?</span>
+          </summary>
+          <div class="faq-body">
+            <p>Próximamente. Estamos desarrollando la versión web y aplicación instalable (PWA) para ordenador y para iPhone, con procesamiento local en el navegador. Ten en cuenta que la firma con DNIe por NFC y los certificados del sistema seguirán disponibles solo en la app Android.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Guías prácticas SEO -->
+  <section id="guias" class="section" aria-labelledby="guias-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guias-title">Guías prácticas para tus trámites en España</h2>
+        <p>Pasos claros, plantillas de marca de agua y requisitos reales de cada sede electrónica.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3><a href="/guias/que-tapar-dni-alquiler-piso/">Qué tapar del DNI para alquilar un piso</a></h3>
+          <p>Qué campos cubrir con barras opacas, por qué el pixelado es inseguro y cómo evitar olvidar la banda MRZ del reverso.</p>
+        </article>
+        <article class="card">
+          <h3><a href="/guias/comprimir-pdf-menos-2-mb-dgt/">Cómo bajar un PDF a menos de 2 MB para la DGT</a></h3>
+          <p>Cómo reducir facturas o justificantes sin que queden ilegibles y evitar el rechazo por cartera PDF.</p>
+        </article>
+        <article class="card">
+          <h3><a href="/guias/puede-hotel-pedir-copia-dni-aepd/">¿Puede un hotel pedirme copia del DNI?</a></h3>
+          <p>Qué dice el criterio oficial de la AEPD frente al Real Decreto 933/2021 y qué hacer en recepción o en reservas online.</p>
+        </article>
+        <article class="card">
+          <h3><a href="/guias/limites-tamano-pdf-sedes-electronicas/">Límite de tamaño de cada sede electrónica</a></h3>
+          <p>Tabla orientativa actualizada con los topes de DGT, Madrid, CCAA, Mercurio, REG, SEPE, Seguridad Social, Becas y AEAT.</p>
+        </article>
+        <article class="card">
+          <h3><a href="/guias/firmar-pdf-certificado-fnmt-movil/">Cómo firmar un PDF con certificado FNMT en el móvil</a></h3>
+          <p>Paso a paso para aplicar firma electrónica avanzada (PAdES) en Android sin ordenador ni AutoFirma, y verificarla en VALIDe.</p>
+        </article>
+        <article class="card">
+          <h3><a href="/guias/ocultar-datos-personales-documento-ia-chatgpt/">Ocultar datos antes de subir un documento a una IA</a></h3>
+          <p>Cómo anonimizar nóminas, contratos o informes médicos para ChatGPT sin dejar texto oculto debajo de los recuadros.</p>
+        </article>
+      </div>
+
+      <div class="mt-lg">
+        <a class="btn-secondary" href="/guias/">Ver las 8 guías completas</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. Independencia institucional -->
+  <section class="section section-muted" aria-labelledby="independencia-title">
+    <div class="wrap">
+      <div class="callout-legal">
+        <h2 id="independencia-title">Independencia institucional</h2>
+        <p class="mb-0">TrámitesPDF es una herramienta privada e independiente de digitalización y edición local de documentos. No está afiliada, patrocinada ni avalada por la Policía Nacional, la FNMT, la AEPD, la DGT ni ningún organismo de la Administración Pública española.</p>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="site"><div class="wrap">
-<ul>
-<li><a href="/">Inicio</a></li>
-<li><a href="/privacidad/">Política de privacidad</a></li>
-<li><a href="mailto:contacto@tramitespdf.app">contacto@tramitespdf.app</a></li>
-</ul>
-<p>&copy; 2026 MRodas Digital. TrámitesPDF es una herramienta privada e independiente.</p>
-</div></footer>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-heading">TrámitesPDF</p>
+        <p>App Android 100 % offline para proteger tu DNI, comprimir PDF al límite de cada sede, ocultar datos y firmar con certificado FNMT o DNIe sin subir nada a la nube.</p>
+        <p class="mb-0"><a class="btn-play btn-sm" href="https://play.google.com/store/apps/details?id=es.tramitespdf.app" rel="noopener">Descargar en Google Play</a></p>
+      </div>
+
+      <div>
+        <p class="footer-heading">Secciones</p>
+        <ul class="footer-links">
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/herramientas/">Herramientas Web (Próximamente)</a></li>
+          <li><a href="/guias/">Guías de trámites</a></li>
+          <li><a href="/#preguntas">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-heading">Legal y contacto</p>
+        <ul class="footer-links">
+          <li><a href="/privacidad/">Política de privacidad</a></li>
+          <li><a href="/aviso-legal/">Aviso legal</a></li>
+          <li><a href="mailto:contacto@tramitespdf.app">contacto@tramitespdf.app</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>TrámitesPDF es una herramienta privada e independiente. No está afiliada, patrocinada ni avalada por la Policía Nacional, la FNMT, la AEPD, la DGT ni ningún organismo de la Administración Pública española.</p>
+      <p>&copy; 2026 MRodas Digital · Dominio oficial: <code>tramitespdf.app</code></p>
+    </div>
+  </div>
+</footer>
+
+<script src="/app.js" defer></script>
 </body>
 </html>
