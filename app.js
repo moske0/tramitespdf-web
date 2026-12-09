@@ -124,7 +124,7 @@
       },
       hotel: {
         wm: "SOLO REGISTRO VIAJERO · 09/12/2026 · NO CONSERVAR COPIA",
-        mrz: true,
+        mrz: false,
         aepd: true,
         banco: false,
         exposed: false

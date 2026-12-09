@@ -784,7 +784,6 @@ code {
   background: var(--primary);
   border-color: var(--primary);
   color: var(--on-primary);
-  font-weight: 600;
 }
 
 .a4-sheet {
@@ -937,10 +936,17 @@ code {
 
 .specimen-status {
   margin-top: 0.75rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
+  display: grid;
   font-size: 0.84rem;
+}
+
+.specimen-status > .status-line {
+  grid-area: 1 / 1;
+}
+
+.specimen-status > .status-line[hidden] {
+  display: flex;
+  visibility: hidden;
 }
 
 .status-line {
@@ -1138,7 +1144,6 @@ code {
   background: var(--primary);
   border-color: var(--primary);
   color: var(--on-primary);
-  font-weight: 600;
 }
 
 .meter-box {
