@@ -222,7 +222,8 @@ a:hover {
 }
 
 .prose {
-  max-width: 46rem;
+  max-width: min(46rem, 100%);
+  min-inline-size: 0;
 }
 
 .hero-grid > *,
@@ -236,7 +237,6 @@ a:hover {
 .dni-cards > *,
 .dni-front-body > *,
 .faq-list > *,
-.prose,
 .card,
 .panel,
 .specimen-shell,
