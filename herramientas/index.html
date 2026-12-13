@@ -27,10 +27,44 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://tramitespdf.app/" },
-    { "@type": "ListItem", "position": 2, "name": "Herramientas Web", "item": "https://tramitespdf.app/herramientas/" }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://tramitespdf.app/#org",
+      "name": "MRodas Digital",
+      "url": "https://tramitespdf.app/",
+      "email": "contacto@tramitespdf.app",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://tramitespdf.app/apple-touch-icon.png"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tramitespdf.app/#website",
+      "url": "https://tramitespdf.app/",
+      "name": "TrámitesPDF",
+      "inLanguage": "es-ES",
+      "publisher": { "@id": "https://tramitespdf.app/#org" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://tramitespdf.app/herramientas/#webpage",
+      "url": "https://tramitespdf.app/herramientas/",
+      "name": "Herramientas Web y PWA (Próximamente) | TrámitesPDF",
+      "description": "Próximamente: herramientas de TrámitesPDF en tu navegador (Windows, Mac, Linux y PWA en iPhone) sin subir archivos a servidores. Mientras tanto, ya disponibles en Android.",
+      "inLanguage": "es-ES",
+      "isPartOf": { "@id": "https://tramitespdf.app/#website" },
+      "breadcrumb": { "@id": "https://tramitespdf.app/herramientas/#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://tramitespdf.app/herramientas/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://tramitespdf.app/" },
+        { "@type": "ListItem", "position": 2, "name": "Herramientas Web", "item": "https://tramitespdf.app/herramientas/" }
+      ]
+    }
   ]
 }
 </script>
@@ -99,7 +133,7 @@
           <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 2.7a1 1 0 0 0-1.5.86v16.88a1 1 0 0 0 1.5.86l15-8.44a1 1 0 0 0 0-1.72l-15-8.44Z"/></svg>
           <span>Usar ya en Android (Google Play)</span>
         </a>
-        <a class="btn-secondary" href="/#herramientas">Ver las 9 herramientas disponibles en Android</a>
+        <a class="btn-secondary" href="/#herramientas">Ver todas las herramientas en Android</a>
       </div>
     </div>
   </section>
@@ -148,7 +182,7 @@
     <div class="footer-grid">
       <div>
         <p class="footer-heading">TrámitesPDF</p>
-        <p>App Android 100 % offline para proteger tu DNI, comprimir PDF al límite de cada sede, ocultar datos y firmar con certificado FNMT o DNIe sin subir nada a la nube.</p>
+        <p>App Android 100 % offline para proteger tu DNI, comprimir PDF al límite de cada sede, ocultar datos con OCR, abrir cualquier PDF y firmar con certificado FNMT sin subir nada a la nube.</p>
         <p class="mb-0"><a class="btn-play btn-sm" href="https://play.google.com/store/apps/details?id=es.tramitespdf.app" rel="noopener">Descargar en Google Play</a></p>
       </div>
       <div>

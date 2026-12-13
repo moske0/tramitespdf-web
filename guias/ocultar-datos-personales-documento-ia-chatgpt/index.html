@@ -29,22 +29,65 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Organization",
+      "@id": "https://tramitespdf.app/#org",
+      "name": "MRodas Digital",
+      "url": "https://tramitespdf.app/",
+      "email": "contacto@tramitespdf.app",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://tramitespdf.app/apple-touch-icon.png"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tramitespdf.app/#website",
+      "url": "https://tramitespdf.app/",
+      "name": "TrámitesPDF",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://tramitespdf.app/#org"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://tramitespdf.app/guias/ocultar-datos-personales-documento-ia-chatgpt/#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://tramitespdf.app/" },
-        { "@type": "ListItem", "position": 2, "name": "Guías", "item": "https://tramitespdf.app/guias/" },
-        { "@type": "ListItem", "position": 3, "name": "Ocultar datos antes de subir a una IA", "item": "https://tramitespdf.app/guias/ocultar-datos-personales-documento-ia-chatgpt/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://tramitespdf.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guías",
+          "item": "https://tramitespdf.app/guias/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ocultar datos antes de subir a una IA",
+          "item": "https://tramitespdf.app/guias/ocultar-datos-personales-documento-ia-chatgpt/"
+        }
       ]
     },
     {
       "@type": "Article",
+      "@id": "https://tramitespdf.app/guias/ocultar-datos-personales-documento-ia-chatgpt/#article",
+      "mainEntityOfPage": "https://tramitespdf.app/guias/ocultar-datos-personales-documento-ia-chatgpt/",
       "headline": "Cómo ocultar datos personales antes de subir un documento a una IA",
       "description": "Cómo anonimizar de verdad documentos PDF y fotos en local antes de compartirlos o analizarlos con herramientas de inteligencia artificial.",
       "inLanguage": "es-ES",
       "datePublished": "2026-12-09",
-      "dateModified": "2026-12-09",
-      "author": { "@type": "Organization", "name": "MRodas Digital" },
-      "publisher": { "@type": "Organization", "name": "MRodas Digital", "logo": { "@type": "ImageObject", "url": "https://tramitespdf.app/apple-touch-icon.png" } },
+      "dateModified": "2026-12-13",
+      "author": {
+        "@id": "https://tramitespdf.app/#org"
+      },
+      "publisher": {
+        "@id": "https://tramitespdf.app/#org"
+      },
       "image": "https://tramitespdf.app/og-image.png"
     }
   ]
@@ -98,7 +141,7 @@
     </nav>
 
     <h1>Cómo ocultar datos personales antes de subir un documento a una IA</h1>
-    <p class="updated">Actualizado el 9 de diciembre de 2026 · Lectura: 5 min</p>
+    <p class="updated">Actualizado el 13 de diciembre de 2026 · Lectura: 5 min</p>
 
     <div class="summary-box">
       <p><strong>Resumen rápido:</strong> dibujar rectángulos negros encima de un PDF en un editor básico suele dejar el texto original intacto debajo y legible para cualquier IA. Para anonimizar una nómina, un contrato o un informe médico antes de subirlo a ChatGPT, genera un PDF nuevo sin el texto original ni metadatos y sustituye cada dato repetido por etiquetas consistentes como <code>[Nombre 1]</code> o <code>[IBAN 1]</code>.</p>
@@ -117,7 +160,8 @@
     <h2>Cómo hacerlo en el móvil sin perder coherencia en el prompt</h2>
     <p>Al usar la herramienta <strong>Ocultar datos</strong> de TrámitesPDF dentro de tu móvil (sin conexión):</p>
     <ol>
-      <li>La app analiza el PDF o fotografía en local y te sugiere automáticamente los datos personales que detecta.</li>
+      <li>La app analiza el PDF, documento escaneado o fotografía en local —<strong>con reconocimiento óptico de texto (OCR) dentro del móvil</strong>— y te sugiere automáticamente los datos personales, caras y códigos QR que detecta.</li>
+      <li>En el editor a pantalla completa alternas entre <strong>«Mover»</strong> (para desplazar y ampliar sin crear bloques por error) y <strong>«Tapar»</strong> (para arrastrar y ocultar), con <strong>Deshacer y Rehacer</strong>.</li>
       <li>Asigna etiquetas numeradas como <code>[Nombre 1]</code>, <code>[Nombre 2]</code> o <code>[IBAN 1]</code> manteniendo el mismo número cuando ese dato se repite en varias cláusulas, para que la IA siga entendiendo quién paga a quién sin conocer los datos reales.</li>
       <li>Puedes escribir un apellido o palabra en el buscador propio para tapar todas sus apariciones de una vez.</li>
       <li>Exporta un archivo nuevo sin el texto original ni metadatos ocultos: lo tapado no se puede recuperar.</li>
@@ -153,7 +197,7 @@
     <div class="footer-grid">
       <div>
         <p class="footer-heading">TrámitesPDF</p>
-        <p>App Android 100 % offline para proteger tu DNI, comprimir PDF al límite de cada sede, ocultar datos y firmar con certificado FNMT o DNIe sin subir nada a la nube.</p>
+        <p>App Android 100 % offline para proteger tu DNI, comprimir PDF al límite de cada sede, ocultar datos con OCR, abrir cualquier PDF y firmar con certificado FNMT sin subir nada a la nube.</p>
         <p class="mb-0"><a class="btn-play btn-sm" href="https://play.google.com/store/apps/details?id=es.tramitespdf.app" rel="noopener">Descargar en Google Play</a></p>
       </div>
       <div>

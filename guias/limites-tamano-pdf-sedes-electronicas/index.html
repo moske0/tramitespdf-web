@@ -29,22 +29,65 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Organization",
+      "@id": "https://tramitespdf.app/#org",
+      "name": "MRodas Digital",
+      "url": "https://tramitespdf.app/",
+      "email": "contacto@tramitespdf.app",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://tramitespdf.app/apple-touch-icon.png"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tramitespdf.app/#website",
+      "url": "https://tramitespdf.app/",
+      "name": "TrámitesPDF",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://tramitespdf.app/#org"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://tramitespdf.app/guias/limites-tamano-pdf-sedes-electronicas/#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://tramitespdf.app/" },
-        { "@type": "ListItem", "position": 2, "name": "Guías", "item": "https://tramitespdf.app/guias/" },
-        { "@type": "ListItem", "position": 3, "name": "Límites de tamaño en sedes electrónicas", "item": "https://tramitespdf.app/guias/limites-tamano-pdf-sedes-electronicas/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://tramitespdf.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guías",
+          "item": "https://tramitespdf.app/guias/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Límites de tamaño en sedes electrónicas",
+          "item": "https://tramitespdf.app/guias/limites-tamano-pdf-sedes-electronicas/"
+        }
       ]
     },
     {
       "@type": "Article",
+      "@id": "https://tramitespdf.app/guias/limites-tamano-pdf-sedes-electronicas/#article",
+      "mainEntityOfPage": "https://tramitespdf.app/guias/limites-tamano-pdf-sedes-electronicas/",
       "headline": "Límite de tamaño de cada sede electrónica en España",
       "description": "Referencia orientativa del tamaño máximo en megabytes aceptado al adjuntar PDF en organismos públicos españoles.",
       "inLanguage": "es-ES",
       "datePublished": "2026-12-09",
       "dateModified": "2026-12-09",
-      "author": { "@type": "Organization", "name": "MRodas Digital" },
-      "publisher": { "@type": "Organization", "name": "MRodas Digital", "logo": { "@type": "ImageObject", "url": "https://tramitespdf.app/apple-touch-icon.png" } },
+      "author": {
+        "@id": "https://tramitespdf.app/#org"
+      },
+      "publisher": {
+        "@id": "https://tramitespdf.app/#org"
+      },
       "image": "https://tramitespdf.app/og-image.png"
     }
   ]
@@ -163,7 +206,7 @@
     <div class="footer-grid">
       <div>
         <p class="footer-heading">TrámitesPDF</p>
-        <p>App Android 100 % offline para proteger tu DNI, comprimir PDF al límite de cada sede, ocultar datos y firmar con certificado FNMT o DNIe sin subir nada a la nube.</p>
+        <p>App Android 100 % offline para proteger tu DNI, comprimir PDF al límite de cada sede, ocultar datos con OCR, abrir cualquier PDF y firmar con certificado FNMT sin subir nada a la nube.</p>
         <p class="mb-0"><a class="btn-play btn-sm" href="https://play.google.com/store/apps/details?id=es.tramitespdf.app" rel="noopener">Descargar en Google Play</a></p>
       </div>
       <div>

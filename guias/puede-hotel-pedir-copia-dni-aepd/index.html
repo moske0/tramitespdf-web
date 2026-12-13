@@ -29,22 +29,65 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Organization",
+      "@id": "https://tramitespdf.app/#org",
+      "name": "MRodas Digital",
+      "url": "https://tramitespdf.app/",
+      "email": "contacto@tramitespdf.app",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://tramitespdf.app/apple-touch-icon.png"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tramitespdf.app/#website",
+      "url": "https://tramitespdf.app/",
+      "name": "TrámitesPDF",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://tramitespdf.app/#org"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://tramitespdf.app/guias/puede-hotel-pedir-copia-dni-aepd/#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://tramitespdf.app/" },
-        { "@type": "ListItem", "position": 2, "name": "Guías", "item": "https://tramitespdf.app/guias/" },
-        { "@type": "ListItem", "position": 3, "name": "¿Puede un hotel pedir copia del DNI? (AEPD)", "item": "https://tramitespdf.app/guias/puede-hotel-pedir-copia-dni-aepd/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://tramitespdf.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guías",
+          "item": "https://tramitespdf.app/guias/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "¿Puede un hotel pedir copia del DNI? (AEPD)",
+          "item": "https://tramitespdf.app/guias/puede-hotel-pedir-copia-dni-aepd/"
+        }
       ]
     },
     {
       "@type": "Article",
+      "@id": "https://tramitespdf.app/guias/puede-hotel-pedir-copia-dni-aepd/#article",
+      "mainEntityOfPage": "https://tramitespdf.app/guias/puede-hotel-pedir-copia-dni-aepd/",
       "headline": "¿Puede un hotel pedirme copia del DNI? Criterio de la AEPD",
       "description": "Explicación práctica del criterio de la Agencia Española de Protección de Datos sobre las copias de DNI en establecimientos turísticos.",
       "inLanguage": "es-ES",
       "datePublished": "2026-12-09",
       "dateModified": "2026-12-09",
-      "author": { "@type": "Organization", "name": "MRodas Digital" },
-      "publisher": { "@type": "Organization", "name": "MRodas Digital", "logo": { "@type": "ImageObject", "url": "https://tramitespdf.app/apple-touch-icon.png" } },
+      "author": {
+        "@id": "https://tramitespdf.app/#org"
+      },
+      "publisher": {
+        "@id": "https://tramitespdf.app/#org"
+      },
       "image": "https://tramitespdf.app/og-image.png"
     }
   ]
@@ -143,7 +186,7 @@
     <div class="footer-grid">
       <div>
         <p class="footer-heading">TrámitesPDF</p>
-        <p>App Android 100 % offline para proteger tu DNI, comprimir PDF al límite de cada sede, ocultar datos y firmar con certificado FNMT o DNIe sin subir nada a la nube.</p>
+        <p>App Android 100 % offline para proteger tu DNI, comprimir PDF al límite de cada sede, ocultar datos con OCR, abrir cualquier PDF y firmar con certificado FNMT sin subir nada a la nube.</p>
         <p class="mb-0"><a class="btn-play btn-sm" href="https://play.google.com/store/apps/details?id=es.tramitespdf.app" rel="noopener">Descargar en Google Play</a></p>
       </div>
       <div>
