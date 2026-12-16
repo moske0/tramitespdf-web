@@ -1,6 +1,6 @@
 # TrámitesPDF (tramitespdf.app)
 
-> App Android 100 % offline para preparar documentos de trámites en España (DNI protegido, compresión de PDF para sedes electrónicas, ocultación de datos para IA, escaneo, unión, división y firma electrónica avanzada con certificado FNMT o DNIe por NFC) sin subir archivos a servidores.
+> App Android que procesa los documentos en el propio móvil para preparar documentación de trámites en España (DNI protegido, compresión de PDF para sedes electrónicas, ocultación de datos para IA, escaneo, unión, división y firma electrónica avanzada con certificado FNMT o DNIe por NFC) sin subir archivos a servidores.
 
 - **Editor:** MRodas Digital
 - **Contacto:** contacto@tramitespdf.app

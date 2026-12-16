@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>TrámitesPDF: protege tu DNI y prepara tus PDF sin nube</title>
     <meta name="description"
-        content="Protege tu DNI con marca de agua y barras opacas, oculta datos con OCR, comprime PDF a menos de 2 MB para la DGT, abre cualquier PDF sin anuncios al leer y firma con certificado FNMT 100 % offline en Android.">
+        content="Protege tu DNI con marca de agua y barras opacas, oculta datos con OCR, comprime PDF a menos de 2 MB para la DGT, abre cualquier PDF sin anuncios al leer y firma con certificado FNMT o DNIe en tu Android, sin subir archivos.">
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="#1D4ED8">
     <link rel="canonical" href="https://tramitespdf.app/">
@@ -28,7 +28,7 @@
     <meta property="og:image:width" content="2400">
     <meta property="og:image:height" content="1260">
     <meta property="og:image:alt"
-        content="TrámitesPDF: app Android para proteger tu DNI y comprimir o firmar PDF 100 % offline">
+        content="TrámitesPDF: app Android para proteger tu DNI y comprimir o firmar PDF sin subirlos a la nube">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="TrámitesPDF: protege tu DNI y prepara tus PDF sin nube">
     <meta name="twitter:description"
@@ -62,7 +62,7 @@
       "@id": "https://tramitespdf.app/#webpage",
       "url": "https://tramitespdf.app/",
       "name": "TrámitesPDF: protege tu DNI y prepara tus PDF sin nube",
-      "description": "Protege tu DNI con marca de agua y barras opacas, oculta datos con OCR, comprime PDF a menos de 2 MB para la DGT, abre cualquier PDF sin anuncios al leer y firma con certificado FNMT 100 % offline en Android.",
+      "description": "Protege tu DNI con marca de agua y barras opacas, oculta datos con OCR, comprime PDF a menos de 2 MB para la DGT, abre cualquier PDF sin anuncios al leer y firma con certificado FNMT o DNIe en tu Android, sin subir archivos.",
       "inLanguage": "es-ES",
       "isPartOf": { "@id": "https://tramitespdf.app/#website" },
       "about": { "@id": "https://tramitespdf.app/#app" },
@@ -116,7 +116,7 @@
           "name": "¿Mis documentos o mi DNI se suben a algún sitio?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Todo el procesamiento de documentos se hace en tu propio móvil Android y ningún archivo sale de él. La app solo usa internet para los anuncios de Google y la compra opcional para quitarlos; sus herramientas funcionan incluso en Modo Avión."
+            "text": "No. Todo el procesamiento de documentos se hace en tu propio móvil Android y ningún archivo sale de él. La app solo usa internet para servicios de Google: los anuncios, la compra opcional para quitarlos, las valoraciones y la primera descarga del escáner y del reconocimiento de texto. Después, sus herramientas funcionan incluso en Modo Avión."
           }
         },
         {
@@ -124,7 +124,7 @@
           "name": "¿La firma tiene validez legal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Depende de cuál elijas. La firma dibujada con el dedo es práctica para autorizaciones cotidianas o acuerdos entre particulares, pero no equivale a un certificado digital. La firma con tu certificado de la FNMT (u otro reconocido instalado en Android) genera una firma electrónica avanzada (PAdES) comprobable en VALIDe y Adobe Acrobat para presentar documentos ante la Administración. Próximamente se añadirá también la firma con DNIe por NFC."
+            "text": "Depende de cuál elijas. La firma dibujada con el dedo es práctica para autorizaciones cotidianas o acuerdos entre particulares, pero no equivale a un certificado digital. La firma con tu certificado de la FNMT (u otro reconocido instalado en Android) genera una firma electrónica avanzada (PAdES) comprobable en VALIDe y Adobe Acrobat para presentar documentos ante la Administración. La firma con DNIe por NFC también es una firma electrónica avanzada (PAdES)."
           }
         },
         {
@@ -140,7 +140,7 @@
           "name": "¿Qué permisos pide en Android?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pide permiso NFC (para la firma con DNIe, próximamente) e internet y facturación únicamente para los anuncios de Google y la compra opcional para quitarlos. El código propio de la app nunca abre conexiones de red con tus documentos. No pide ubicación, contactos ni cámara (el escáner lo abre el sistema) y utiliza el selector nativo de Android para archivos."
+            "text": "Pide permiso NFC (para la firma con DNIe), facturación (para la compra opcional que quita los anuncios) e internet, solo para servicios de Google: los anuncios, la compra, las valoraciones y la primera descarga del escáner y del reconocimiento de texto. El código propio de la app nunca abre conexiones de red con tus documentos. No pide ubicación, contactos ni cámara (el escáner lo abre el sistema) y utiliza el selector nativo de Android para archivos."
           }
         },
         {
@@ -223,7 +223,7 @@
                             <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                             <path d="m9 12 2 2 4-4" />
                         </svg>
-                        <span>100 % offline · Sin nube</span>
+                        <span>Todo en tu móvil · Sin nube</span>
                     </p>
                     <h1 id="hero-title">Protege tu DNI antes de enviarlo</h1>
                     <p class="hero-lead">Sin nube, sin cuenta y sin suscripción. Prepara tu DNI en una hoja A4, comprime
@@ -618,12 +618,10 @@
                                                 d="M6 8.32a7.43 7.43 0 0 1 0 7.36M9.46 6.21a11.76 11.76 0 0 1 0 11.58M12.91 4.1a15.91 15.91 0 0 1 .01 15.8M16.37 2a20.16 20.16 0 0 1 0 20" />
                                         </svg>
                                     </span>
-                                    <h3>9. Firma con DNIe por NFC <span class="tag tag-amber">Próximamente</span></h3>
+                                    <h3>9. Firma con DNIe por NFC</h3>
                                 </div>
                                 <p>Acerca tu DNI electrónico a la parte trasera del móvil, introduce el CAN de 6 dígitos
-                                    y tu PIN, y firma con firma electrónica avanzada. Ni el CAN ni el PIN se guardan ni
-                                    salen del dispositivo (construida; pendiente de revisión de licencia antes de
-                                    publicarla).</p>
+                                    y tu PIN, y firma con firma electrónica avanzada. Ni el CAN ni el PIN se guardan ni salen del dispositivo.</p>
                                 <div class="card-meta">
                                     <span class="chip">NFC directo</span>
                                     <span class="chip">Sin ordenador</span>
@@ -993,12 +991,11 @@
                     </article>
 
                     <article class="card">
-                        <h3>DNIe por NFC <span class="tag tag-amber">Próximamente</span></h3>
+                        <h3>DNIe por NFC</h3>
                         <p><strong>Para:</strong> firmar con validez ante la Administración aunque no tengas ningún
                             certificado descargado en el teléfono.</p>
                         <p>Acerca tu DNI electrónico al lector NFC del móvil, introduce CAN y PIN y firma localmente.
-                            Tus claves se usan solo durante la firma y nunca se almacenan (construida; pendiente de
-                            revisión de licencia antes de publicarla).</p>
+                            Tus claves se usan solo durante la firma y nunca se almacenan.</p>
                         <div class="card-meta"><span class="chip">Firma electrónica avanzada</span></div>
                     </article>
                 </div>
@@ -1016,17 +1013,14 @@
                 <div class="offline-banner">
                     <h2 id="avion-title">Actívala en Modo Avión y compruébalo tú mismo</h2>
                     <p>En muchas webs y apps de PDF tienes que creer la promesa de que «borran el archivo tras
-                        procesarlo». En TrámitesPDF todas las herramientas de documentos funcionan sin conexión: el
-                        código propio de la app nunca abre conexiones de red y tus archivos, las fotos de tu DNI, tus
+                        procesarlo». En TrámitesPDF las herramientas de documentos funcionan sin conexión (el escáner y el reconocimiento de texto se descargan la primera vez que los usas): el código propio de la app nunca abre conexiones de red y tus archivos, las fotos de tu DNI, tus
                         firmas y tus certificados nunca salen de tu móvil.</p>
                 </div>
 
                 <div class="grid-3 mt-lg">
                     <article class="card">
                         <h3>Permisos mínimos y transparentes</h3>
-                        <p>Solo pide <strong>NFC</strong> (para firmar con DNIe, próximamente) e
-                            <strong>internet/facturación</strong> únicamente para los anuncios de Google y la compra
-                            opcional para quitarlos. No pide ubicación, contactos ni cámara (el escáner lo abre el
+                        <p>Solo pide <strong>NFC</strong> (para firmar con DNIe) e <strong>internet/facturación</strong> para servicios de Google: los anuncios, la compra opcional para quitarlos, las valoraciones y la primera descarga del escáner y del reconocimiento de texto. No pide ubicación, contactos ni cámara (el escáner lo abre el
                             sistema).</p>
                     </article>
                     <article class="card">
@@ -1209,8 +1203,7 @@
                         </summary>
                         <div class="faq-body">
                             <p>No. Todo el procesamiento de documentos se hace en tu propio móvil Android y ningún
-                                archivo sale de él. La app solo usa internet para los anuncios de Google y la compra
-                                opcional para quitarlos; sus herramientas funcionan incluso en Modo Avión.</p>
+                                archivo sale de él. La app solo usa internet para servicios de Google: los anuncios, la compra opcional para quitarlos, las valoraciones y la primera descarga del escáner y del reconocimiento de texto. Después, sus herramientas funcionan incluso en Modo Avión.</p>
                         </div>
                     </details>
 
@@ -1227,8 +1220,7 @@
                                 cotidianas o acuerdos entre particulares, pero no equivale a un certificado digital. La
                                 firma con tu certificado de la FNMT (u otro reconocido instalado en Android) genera una
                                 <strong>firma electrónica avanzada (PAdES)</strong> comprobable en VALIDe y Adobe
-                                Acrobat para presentar documentos ante la Administración. Próximamente se añadirá
-                                también la firma con DNIe por NFC.</p>
+                                Acrobat para presentar documentos ante la Administración. La firma con DNIe por NFC también es una firma electrónica avanzada (PAdES).</p>
                         </div>
                     </details>
 
@@ -1257,8 +1249,7 @@
                             <span>¿Qué permisos pide en Android?</span>
                         </summary>
                         <div class="faq-body">
-                            <p>Pide permiso NFC (para la firma con DNIe, próximamente) e internet y facturación
-                                únicamente para los anuncios de Google y la compra opcional para quitarlos. El código
+                            <p>Pide permiso NFC (para la firma con DNIe), facturación (para la compra opcional que quita los anuncios) e internet, solo para servicios de Google: los anuncios, la compra, las valoraciones y la primera descarga del escáner y del reconocimiento de texto. El código
                                 propio de la app nunca abre conexiones de red con tus documentos. No pide ubicación,
                                 contactos ni cámara (el escáner lo abre el sistema) y utiliza el selector nativo de
                                 Android para archivos.</p>
@@ -1355,7 +1346,7 @@
             <div class="footer-grid">
                 <div>
                     <p class="footer-heading">TrámitesPDF</p>
-                    <p>App Android 100 % offline para proteger tu DNI, comprimir PDF al límite de cada sede, ocultar datos con OCR, abrir cualquier PDF y firmar con certificado FNMT sin subir nada a la nube.</p>
+                    <p>App Android que procesa tus documentos en el propio móvil para proteger tu DNI, comprimir PDF al límite de cada sede, ocultar datos con OCR, abrir cualquier PDF y firmar con certificado o DNIe sin subir tus archivos a la nube.</p>
                     <p class="mb-0"><a class="btn-play btn-sm"
                             href="https://play.google.com/store/apps/details?id=es.tramitespdf.app"
                             rel="noopener">Descargar en Google Play</a></p>
