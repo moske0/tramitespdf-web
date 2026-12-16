@@ -4,7 +4,7 @@ Sitio estático (HTML + CSS + JavaScript mínimo propio, sin frameworks, sin coo
 
 ## Estructura principal
 
-- `index.html`: portada principal con simulador interactivo de DNI protegido, comparador de compresión por sede electrónica, demostración de anonimizado para IA, las 10 herramientas de la app Android, modelo de precio sin suscripciones, preguntas frecuentes y enlaces a guías.
+- `index.html`: portada principal con simulador interactivo de DNI protegido, comparador de compresión por sede electrónica, demostración de anonimizado para IA, las 13 herramientas de la app Android, modelo de precio sin suscripciones, preguntas frecuentes y enlaces a guías.
 - `herramientas/index.html`: página informativa de la futura versión Web / PWA («Próximamente»).
 - `guias/`: directorio con 8 guías SEO prácticas orientadas a trámites en España.
 - `privacidad/index.html`: política de privacidad oficial en `/privacidad/` (URL enlazada en Google Play).

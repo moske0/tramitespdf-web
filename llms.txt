@@ -20,6 +20,9 @@
 8. **Firmar PDF (manuscrita):** trazo vectorial suave reutilizable, con aviso si el PDF ya tiene firma digital.
 9. **Firma con certificado digital:** firma electrónica avanzada (PAdES) con certificado FNMT u otro reconocido instalado en Android, verificable en VALIDe y Adobe Acrobat.
 10. **Firma con DNIe por NFC:** firma electrónica avanzada (PAdES) leyendo el DNI electrónico por NFC con CAN y PIN (sin almacenar claves).
+11. **Proteger PDF:** contraseña para abrir el PDF, restricciones de impresión, copia y edición, o ambas, con cifrado AES de 256 bits.
+12. **Desproteger PDF:** quita la contraseña o las restricciones de un PDF si conoces la contraseña; no adivina contraseñas.
+13. **Marca de agua:** texto o imagen sobre todas las páginas o las elegidas, sin convertir el texto en imagen.
 
 ## Versión Web y PWA
 - **Estado:** Próximamente (actualmente no disponible en navegador; anunciada en https://tramitespdf.app/herramientas/).
