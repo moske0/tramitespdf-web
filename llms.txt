@@ -16,9 +16,10 @@
 4. **Escanear a PDF:** escaneo multipágina con recorte automático y reordenación.
 5. **Unir PDF:** combina varios PDF y fotos conservando el texto seleccionable.
 6. **Dividir y extraer páginas:** extracción por miniaturas o rangos (`1-3, 7`).
-7. **Firmar PDF (manuscrita):** trazo vectorial suave reutilizable, con aviso si el PDF ya tiene firma digital.
-8. **Firma con certificado digital:** firma electrónica avanzada (PAdES) con certificado FNMT u otro reconocido instalado en Android, verificable en VALIDe y Adobe Acrobat.
-9. **Firma con DNIe por NFC:** firma electrónica avanzada (PAdES) leyendo el DNI electrónico por NFC con CAN y PIN (sin almacenar claves).
+7. **Organizar páginas:** borrar, reordenar y girar páginas de un PDF conservando el texto original.
+8. **Firmar PDF (manuscrita):** trazo vectorial suave reutilizable, con aviso si el PDF ya tiene firma digital.
+9. **Firma con certificado digital:** firma electrónica avanzada (PAdES) con certificado FNMT u otro reconocido instalado en Android, verificable en VALIDe y Adobe Acrobat.
+10. **Firma con DNIe por NFC:** firma electrónica avanzada (PAdES) leyendo el DNI electrónico por NFC con CAN y PIN (sin almacenar claves).
 
 ## Versión Web y PWA
 - **Estado:** Próximamente (actualmente no disponible en navegador; anunciada en https://tramitespdf.app/herramientas/).
